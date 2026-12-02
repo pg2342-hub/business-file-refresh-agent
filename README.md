@@ -15,15 +15,15 @@ It runs in two parts.
 
 Code then decides what stands (`refresh/guard.py`):
 
-- A memo sentence that cites an id no tool returned sends the file to an analyst instead of closing it.
-- A sanctions hit where the name and the country both agree forces escalation, whatever Claude proposed.
+- A memo sentence that cites an id no tool returned sends the file to an analyst instead of closing it. The check confirms the cited record was read, not that it supports the sentence; that is what the analysts' blind memo review is for.
+- A sanctions hit where the name and the country both agree forces escalation, whatever Claude proposed. The guard only screens parties whose names the session actually read from the portal.
 - A file the agent never managed to open is reported as not completed, never as complete.
 
 `scripts/compile_sop.py` turns the written procedure into agent steps a reviewer can audit and lists every place the procedure is silent or ambiguous, with the conservative default the agent uses until a compliance officer answers.
 
 ## Results
 
-30 customer files with an answer key: 10 complete, 8 request information, 6 enhanced due diligence, 6 escalate. The gate (`gate.yml`) needs 28 of 30 files passing every check on every run and zero missed escalations or enhanced due diligence referrals. The three runs replay recorded live runs on three portal layouts: the original, a vendor rename, and the rename plus a session-timeout page, folded attachments and paginated wires.
+One recorded live run per layout, on 30 invented customer files with an answer key: 10 complete, 8 request information, 6 enhanced due diligence, 6 escalate. The gate (`gate.yml`) needs 28 of 30 files passing every check on every run and zero missed escalations or enhanced due diligence referrals. The three runs replay recorded live runs on three portal layouts: the original, a vendor rename, and the rename plus a session-timeout page, folded attachments and paginated wires.
 
 | | Files read on layout v1 / v2 / v3 | Files passing all checks | Missed escalations | Verdict |
 |---|---|---|---|---|
@@ -44,6 +44,8 @@ python scripts/pull_files.py --layout v2 --repair none # watch the fixed bot fai
 golive run golive.yml --agent agent:rules_agent --out reports/rules      # the rules baseline
 golive run golive.yml --agent agent:claude_replay --out reports/claude  # grade the recorded Claude runs, no key needed
 ```
+
+Replay grading maps the first, second and third golive run to layouts v1, v2 and v3 in order, so grade with `runs: 3` and no retries. Latency in `reports/*/results.json` is replay time; the live times are in `runs/claude/run_*.jsonl` under `usage`.
 
 Live runs need `ANTHROPIC_API_KEY` and run in the `claude.yml` workflow: compile the procedure, pull every file through the browser on each layout with repair on, run the judgment step in parallel, grade, and commit the recordings.
 

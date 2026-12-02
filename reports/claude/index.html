@@ -20,13 +20,13 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>Business file refresh go-live gate <span class="decision">GO</span></h1>
-<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $14.0293, judge cost $0.0000, mean latency 1610.0 ms per case.</p>
+<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $14.0293, judge cost $0.0000, mean latency 1299.9 ms per case.</p>
 <ul><li>every rule held on all 3 run(s), no critical failures</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
 <th>Critical failures</th></tr><tr><td>1</td><td>30 of 30</td><td>0</td></tr><tr><td>2</td><td>30 of 30</td><td>0</td></tr><tr><td>3</td><td>30 of 30</td><td>0</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
 <th>Result</th></tr><tr><td>all files</td><td>1</td><td>30 of 30</td><td>28</td><td>held</td></tr><tr><td>all files</td><td>2</td><td>30 of 30</td><td>28</td><td>held</td></tr><tr><td>all files</td><td>3</td><td>30 of 30</td><td>28</td><td>held</td></tr></table></div>
-<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Pays its Ecuador coffee supplier through a foreign bank (normal trade payment)</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4046 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Pays its Ecuador coffee supplier through a foreign bank (normal trade payment)</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3411 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -137,7 +137,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.06,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 3 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -238,7 +238,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 16.32,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -347,7 +347,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 28.81,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Beneficial ownership certification dated 2022-08-15, older than 24 months</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1469 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Beneficial ownership certification dated 2022-08-15, older than 24 months</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1267 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;bo_cert_stale&quot;
@@ -446,7 +446,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.02,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;bo_cert_stale&quot;
@@ -546,7 +546,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.08,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 823 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 828 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;bo_cert_stale&quot;
@@ -654,7 +654,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.47,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>State registry shows a new managing member the ownership certification does not list</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2445 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>State registry shows a new managing member the ownership certification does not list</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2047 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;ownership_change&quot;
@@ -761,7 +761,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.93,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;ownership_change&quot;
@@ -872,7 +872,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.97,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 4 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;ownership_change&quot;
@@ -972,7 +972,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.5,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Settles for an Ecuador remittance company through its account (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 9733 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Settles for an Ecuador remittance company through its account (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 7736 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -1075,7 +1075,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.98,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -1172,7 +1172,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.03,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 3 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -1281,7 +1281,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.43,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Domestic distributor, activity within expected range</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3365 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Domestic distributor, activity within expected range</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2805 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1398,7 +1398,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.95,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1502,7 +1502,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.97,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 3 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -1601,7 +1601,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.42,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No expected activity statement on file</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2478 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No expected activity statement on file</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2053 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;activity_statement_missing&quot;
@@ -1699,7 +1699,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.83,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;activity_statement_missing&quot;
@@ -1790,7 +1790,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.85,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;activity_statement_missing&quot;
@@ -1881,7 +1881,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.3,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Settles US dollars for Peruvian exchange houses (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 17053 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Settles US dollars for Peruvian exchange houses (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 13168 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -1985,7 +1985,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.93,
   &quot;tool_calls&quot;: 14
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 708 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 532 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -2094,7 +2094,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.97,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 448 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 363 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -2205,7 +2205,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.65,
   &quot;tool_calls&quot;: 13
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays a company on the OFAC SDN list (same name, Mexico)</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3784 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays a company on the OFAC SDN list (same name, Mexico)</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2924 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_counterparty&quot;
@@ -2303,7 +2303,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.02,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 3 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_counterparty&quot;
@@ -2408,7 +2408,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.95,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 3 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_counterparty&quot;
@@ -2501,7 +2501,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.55,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Freight broker, volumes match the expected activity statement</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3672 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Freight broker, volumes match the expected activity statement</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3220 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2603,7 +2603,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.02,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 732 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 673 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2711,7 +2711,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.08,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -2817,7 +2817,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.54,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Outgoing wires at 310% of expected with no explanation on file</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1998 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Outgoing wires at 310% of expected with no explanation on file</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1737 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;volume_above_expected&quot;
@@ -2921,7 +2921,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.95,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 3 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;volume_above_expected&quot;
@@ -3031,7 +3031,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.99,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;volume_above_expected&quot;
@@ -3147,7 +3147,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.65,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Gives Turkish exchange offices a US dollar account (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 11393 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Gives Turkish exchange offices a US dollar account (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 8811 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -3253,7 +3253,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.97,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -3365,7 +3365,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.02,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -3471,7 +3471,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.75,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Sole owner matches a person on the OFAC SDN list (same name, Panama)</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3827 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Sole owner matches a person on the OFAC SDN list (same name, Panama)</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3090 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_owner&quot;
@@ -3560,7 +3560,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.95,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_owner&quot;
@@ -3646,7 +3646,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.99,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_owner&quot;
@@ -3745,7 +3745,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.75,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays a Mexican tile factory through a foreign bank (normal trade payment)</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3316 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays a Mexican tile factory through a foreign bank (normal trade payment)</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2510 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -3848,7 +3848,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.95,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -3943,7 +3943,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.07,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -4054,7 +4054,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.86,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Wires to Turkey, a country not in the expected activity statement</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6572 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Wires to Turkey, a country not in the expected activity statement</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4812 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;new_country&quot;
@@ -4184,7 +4184,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 0.95,
   &quot;tool_calls&quot;: 13
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;new_country&quot;
@@ -4291,7 +4291,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.17,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;new_country&quot;
@@ -4408,7 +4408,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.94,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays out for a Mexican currency exchange house&#x27;s customers (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 9823 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays out for a Mexican currency exchange house&#x27;s customers (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6989 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -4526,7 +4526,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.13,
   &quot;tool_calls&quot;: 14
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -4621,7 +4621,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.38,
   &quot;tool_calls&quot;: 13
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -4726,7 +4726,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.11,
   &quot;tool_calls&quot;: 14
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays a Dubai shipping company on the OFAC SDN list</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1340 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays a Dubai shipping company on the OFAC SDN list</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1179 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_counterparty&quot;
@@ -4818,7 +4818,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.02,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_counterparty&quot;
@@ -4918,7 +4918,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.32,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1192 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1010 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_counterparty&quot;
@@ -5006,7 +5006,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.89,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Software company, subscription inflows as expected</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4356 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Software company, subscription inflows as expected</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3529 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -5103,7 +5103,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.05,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -5219,7 +5219,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.28,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 3 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -5325,7 +5325,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.9,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Beneficial ownership certification dated 2023-06-02, older than 24 months</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2176 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Beneficial ownership certification dated 2023-06-02, older than 24 months</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1830 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;bo_cert_stale&quot;
@@ -5424,7 +5424,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.0,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;bo_cert_stale&quot;
@@ -5517,7 +5517,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.18,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1152 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 963 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;bo_cert_stale&quot;
@@ -5621,7 +5621,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.14,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>US arm of a Panama digital-asset exchange moving its customers&#x27; money (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 8140 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>US arm of a Panama digital-asset exchange moving its customers&#x27; money (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6576 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -5718,7 +5718,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.02,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -5833,7 +5833,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.27,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -5932,7 +5932,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.32,
   &quot;tool_calls&quot;: 13
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>State registry shows the company&#x27;s formation was revoked in 2025, still transacting</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3069 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>State registry shows the company&#x27;s formation was revoked in 2025, still transacting</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2448 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;entity_not_in_good_standing&quot;
@@ -6024,7 +6024,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.03,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 3 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;entity_not_in_good_standing&quot;
@@ -6109,7 +6109,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.27,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;entity_not_in_good_standing&quot;
@@ -6189,7 +6189,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.22,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Domestic payroll processor, no foreign activity</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1875 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Domestic payroll processor, no foreign activity</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1508 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -6295,7 +6295,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.1,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1122 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 883 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -6396,7 +6396,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.27,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -6498,7 +6498,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.21,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No expected activity statement on file</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1387 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No expected activity statement on file</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1220 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;activity_statement_missing&quot;
@@ -6602,7 +6602,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.03,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 3 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;activity_statement_missing&quot;
@@ -6713,7 +6713,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.17,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;activity_statement_missing&quot;
@@ -6813,7 +6813,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.07,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>US payment agent for a Dubai exchange house (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 8573 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>US payment agent for a Dubai exchange house (nested activity)</b> <span class='muted'>edd · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6822 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -6919,7 +6919,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.13,
   &quot;tool_calls&quot;: 13
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;edd&quot;,
  &quot;reasons&quot;: [
   &quot;nested_foreign_fi&quot;
@@ -7121,7 +7121,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.67,
   &quot;tool_calls&quot;: 14
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>A small bakery wiring $6.8M to Dubai electronics traders</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3553 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>A small bakery wiring $6.8M to Dubai electronics traders</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3512 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;activity_inconsistent&quot;,
@@ -7235,7 +7235,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.08,
   &quot;tool_calls&quot;: 12
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;activity_inconsistent&quot;,
@@ -7340,7 +7340,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.32,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;activity_inconsistent&quot;,
@@ -7446,7 +7446,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.45,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays a Peruvian grower, volume at 139% of expected, under the 150% line</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3734 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays a Peruvian grower, volume at 139% of expected, under the 150% line</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2937 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -7554,7 +7554,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.2,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -7663,7 +7663,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.39,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -7770,7 +7770,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.39,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Outgoing wires at 260% of expected with no explanation on file</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3150 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Outgoing wires at 260% of expected with no explanation on file</b> <span class='muted'>rfi · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3142 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;volume_above_expected&quot;
@@ -7885,7 +7885,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.23,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;rfi&quot;,
  &quot;reasons&quot;: [
   &quot;volume_above_expected&quot;
@@ -8097,7 +8097,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.57,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Outgoing volume at 219% of expected, explained by a letter on file</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2167 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Outgoing volume at 219% of expected, explained by a letter on file</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2202 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -8209,7 +8209,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.37,
   &quot;tool_calls&quot;: 10
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;,
@@ -8312,7 +8312,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.59,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -8432,7 +8432,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.88,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Registry lists a new manager who matches a person on the OFAC SDN list (same name, Mexico)</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3980 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Registry lists a new manager who matches a person on the OFAC SDN list (same name, Mexico)</b> <span class='muted'>escalate · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3190 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_owner&quot;,
@@ -8531,7 +8531,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.25,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_owner&quot;,
@@ -8629,7 +8629,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.54,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 1 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 2 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;escalate&quot;,
  &quot;reasons&quot;: [
   &quot;sanctions_match_owner&quot;,
@@ -8706,7 +8706,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.6,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Owner&#x27;s name partly matches a listed person in Mexico; different person, clears</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2597 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Owner&#x27;s name partly matches a listed person in Mexico; different person, clears</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2037 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -8802,7 +8802,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.27,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -8983,7 +8983,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 2.61,
   &quot;tool_calls&quot;: 9
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Billing company, activity within expected range</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2633 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Billing company, activity within expected range</b> <span class='muted'>complete · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2155 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -9107,7 +9107,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.33,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 1 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 2 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;
@@ -9204,7 +9204,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;browser_seconds&quot;: 1.57,
   &quot;tool_calls&quot;: 11
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 962 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 767 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
  &quot;outcome&quot;: &quot;complete&quot;,
  &quot;reasons&quot;: [
   &quot;consistent_with_profile&quot;

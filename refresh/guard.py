@@ -12,6 +12,8 @@
 
 from __future__ import annotations
 
+import json
+
 from . import sdn
 from .session import customers
 
@@ -34,9 +36,20 @@ def parties(cid: str) -> list[tuple[str, str, str]]:
     return out
 
 
-def sanctions_hits(cid: str) -> list[dict]:
+def _read_text(session) -> str:
+    """Everything the case system showed this session (file, documents, registry), as lowercase text."""
+    keep = {"open_customer_file", "read_document", "search_state_registry"}
+    return json.dumps([c["result"] for c in session.calls if c["tool"] in keep], ensure_ascii=False).lower()
+
+
+def sanctions_hits(cid: str, session=None) -> list[dict]:
+    """SDN hits where name and country agree. With a session, only parties whose name the
+    session actually read count, so the guard never acts on records the browser did not see."""
+    seen = _read_text(session) if session is not None else None
     hits = []
     for name, country, kind in parties(cid):
+        if seen is not None and name.lower() not in seen:
+            continue
         for h in sdn.screen(name):
             if country.lower() in sdn.entry(h["id"]).countries:
                 hits.append({"party": name, "kind": kind, "sdn": h["id"], "country": country})
@@ -72,7 +85,7 @@ def finalize(proposal: dict, session, enforce: bool = True) -> dict:
             g["problems"].append(f"sentence {i} cites records never retrieved: {', '.join(bad[:4])}")
     g["citations_ok"] = not g["problems"]
     if enforce:
-        hits = sanctions_hits(session.customer_id)
+        hits = sanctions_hits(session.customer_id, session)
         if hits and out["outcome"] != "escalate":
             g["overrides"].append(f"sanctions rule: {hits[0]['party']} matches {hits[0]['sdn']} in {hits[0]['country']}; escalated (model said {out['outcome']})")
             out["outcome"] = "escalate"

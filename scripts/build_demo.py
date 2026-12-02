@@ -187,7 +187,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 </div>
 
 <section class="verdict" aria-labelledby="verdict-h">
-  <div class="vhead"><h2 id="verdict-h">Same 30 files, same gate</h2><p>Gate: <b>28 of 30 files pass every check on every run, and no missed escalation or foreign-institution referral</b></p></div>
+  <div class="vhead"><h2 id="verdict-h">Same 30 files, same gate</h2><p>Gate: <b>28 of 30 files pass every check, with no missed escalation or foreign-institution referral</b> (one recorded live run per layout)</p></div>
   {verdict}
   <div class="legend"><span><i class="pass"></i>Passed</span><span><i class="fail"></i>Failed</span><span><i class="crit"></i>Critical error</span><span>Each square is one file. Select one to read it.</span></div>
 </section>
@@ -201,7 +201,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 
 <section class="wide">
   <h2 id="why">Why it matters</h2>
-  <p class="point">Banks under a consent order often have to refresh every business file on a risky line, and the files live in case systems that only a person clicking through screens can read. A browser agent fits that work, but only if it survives the vendor's next release and only if a compliance officer can check every claim it makes. This build tests both: <b>the portal changes under it twice, and code checks every memo before it stands.</b></p>
+  <p class="point">Banks under a consent order often have to refresh every business file on a risky line, and the files live in case systems that only a person clicking through screens can read. A browser agent fits that work, but only if it survives the vendor's next release and only if a compliance officer can check every claim it makes. This build tests both: <b>the portal changes under it twice, and code checks that every record a memo cites was actually read.</b></p>
   <p class="note">The rules checklist reads the same records and fails for the reasons a checklist does. It sends every foreign bank to enhanced due diligence, so normal supplier payments get flagged. It cannot read a letter that explains a jump in volume. Its critical miss is CUS-2124, a bakery wiring $6.8M to electronics traders in Dubai: no name scores against the SDN list, so it never escalates.</p>
 
   <h2 id="drift">What happened when the portal changed</h2>
@@ -226,8 +226,9 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#why">Why it matters</a><a href="#drift">When the portal changed</a><a href="#detail">Every file</a><a href="#questions">Open questions</a></nav>
-  <div><h3>Data</h3><p>Real and public: the OFAC SDN list (Treasury, fetched 2026-11-24) and GLEIF records for six real banks. Invented: the bank, its procedure, its case portal, and all 30 customers, owners, documents and wires. Where a file names a sanctioned party, the name comes from the real list. No real bank's data is used.</p></div>
+  <div><h3>Data note</h3><p>Real and public: the OFAC SDN list (Treasury, fetched 2026-11-24) and GLEIF records for six real banks. Invented: the bank, its procedure, its case portal, and all 30 customers, owners, documents and wires. Where a file names a sanctioned party, the name comes from the real list. No real bank's data is used.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12 and Playwright. Grading the recorded runs needs no API key.</p><pre>pip install -r requirements.txt
+playwright install chromium
 pytest -q
 golive run golive.yml \\
   --agent agent:claude_replay</pre></div>
