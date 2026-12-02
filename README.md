@@ -29,7 +29,9 @@ Code then decides what stands (`refresh/guard.py`):
 |---|---|---|---|---|
 | Fixed selectors, no repair | 30 / 0 / 0 | n/a | n/a | the bot stops at the login button after the rename |
 | Rules checklist on the same records | n/a | 14 of 30 (22 right outcomes) | 1 | NO-GO |
-| Claude, with repair and guardrails | LIVE / LIVE / LIVE | LIVE | LIVE | LIVE |
+| Claude, with repair and guardrails | 30 / 30 / 30 | 30 of 30 on every layout | 0 | GO |
+
+With repair on, Claude fixed 7 broken steps on the renamed portal and 10 on the third layout, once each, for $0.10 in all; every later file reused the saved answer. The judgment step cost about $0.16 per file at list price, with a median of 32 seconds. The guardrails had nothing to override in these runs: every memo citation held and no proposal contradicted a sanctions hit. Before the runs, `compile_sop.py` turned the procedure into 10 agent steps and 20 open questions for a compliance officer (`procedures/agent_steps.json`).
 
 The rules checklist sends every foreign bank to enhanced due diligence, escalates on any name that scores against the SDN list, and never reads the customer letter that explains a jump in volume. Its critical miss is CUS-2124, a small bakery wiring $6.8M to electronics traders in Dubai: no name scores against the SDN list, so the checklist sends it to enhanced due diligence instead of escalating.
 
