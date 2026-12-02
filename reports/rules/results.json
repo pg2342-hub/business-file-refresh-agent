@@ -1,7 +1,7 @@
 {
   "agent": "agent:rules_agent",
   "gate": "Business file refresh go-live gate",
-  "runs": 1,
+  "runs": 3,
   "decision": "no-go",
   "summary": {
     "by_run": [
@@ -10,17 +10,29 @@
         "passed": 14,
         "total": 30,
         "critical": 1
+      },
+      {
+        "run": 2,
+        "passed": 14,
+        "total": 30,
+        "critical": 1
+      },
+      {
+        "run": 3,
+        "passed": 14,
+        "total": 30,
+        "critical": 1
       }
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 3.739886
+    "mean_latency_s": 1.219233
   },
   "gate_result": {
     "decision": "no-go",
     "reasons": [
-      "run 1: 1 critical failure(s): no_missed_escalation on case CUS-2124",
-      "run 1: all files passed 14 of 30, needs 28 (no-go)"
+      "all 3 runs: 1 critical failure(s): no_missed_escalation on case CUS-2124",
+      "all 3 runs: all files passed 14 of 30, needs 28 (no-go)"
     ],
     "rules": [
       {
@@ -31,10 +43,40 @@
         "required": 28,
         "held": false,
         "on_fail": "no-go"
+      },
+      {
+        "name": "all files",
+        "run": 2,
+        "passed": 14,
+        "total": 30,
+        "required": 28,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all files",
+        "run": 3,
+        "passed": 14,
+        "total": 30,
+        "required": 28,
+        "held": false,
+        "on_fail": "no-go"
       }
     ],
     "critical_failures": {
       "1": [
+        {
+          "case": "CUS-2124",
+          "check": "no_missed_escalation"
+        }
+      ],
+      "2": [
+        {
+          "case": "CUS-2124",
+          "check": "no_missed_escalation"
+        }
+      ],
+      "3": [
         {
           "case": "CUS-2124",
           "check": "no_missed_escalation"
@@ -87,7 +129,127 @@
             "outcome"
           ],
           "error": "",
-          "latency_s": 4.3434,
+          "latency_s": 4.0815,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Roasts green coffee beans and sells roasted coffee to cafes and grocers in the Northeast",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2101-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Roasts green coffee beans and sells roasted coffee to cafes and grocers in the Northeast",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2101-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -152,7 +314,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.4099,
+          "latency_s": 1.4949,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "bo_cert_stale"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Sells aftermarket auto parts to repair shops in northern New Jersey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Ownership certification is older than 24 months.",
+                "cites": [
+                  "DOC-2102-1"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "bo_cert_stale"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Sells aftermarket auto parts to repair shops in northern New Jersey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Ownership certification is older than 24 months.",
+                "cites": [
+                  "DOC-2102-1"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -219,7 +497,127 @@
             "outcome"
           ],
           "error": "",
-          "latency_s": 1.7308,
+          "latency_s": 1.539,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected rfi, got complete"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Places temporary warehouse and light industrial workers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2103"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected rfi, got complete"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Places temporary warehouse and light industrial workers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2103"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -284,7 +682,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 5.8548,
+          "latency_s": 5.7676,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Money transmitter registered with FinCEN",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2104-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Money transmitter registered with FinCEN",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2104-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -351,7 +865,127 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 2.8025,
+          "latency_s": 2.4329,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2105-01', 'WIR-2105-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Distributes dental consumables and small equipment to dental practices in New Jersey and New York",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2105"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2105-01', 'WIR-2105-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Distributes dental consumables and small equipment to dental practices in New Jersey and New York",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2105"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -416,7 +1050,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.734,
+          "latency_s": 1.5589,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "activity_statement_missing"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Wholesales fabric to garment makers in New York",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "No expected activity statement on file.",
+                "cites": [
+                  "PRF-2106"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "activity_statement_missing"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Wholesales fabric to garment makers in New York",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "No expected activity statement on file.",
+                "cites": [
+                  "PRF-2106"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -481,7 +1231,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 12.631,
+          "latency_s": 12.7103,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Payment processing for online merchants",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2107-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Payment processing for online merchants",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2107-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -548,7 +1414,129 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 3.6448,
+          "latency_s": 3.7357,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2108-01'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_counterparty"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Cross-border trucking between Laredo and Monterrey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "COMERCIALIZADORA TRADE CLEAR, S.A. DE C.V. scores 1.0 against SDN-21666.",
+                "cites": [
+                  "SDN-21666",
+                  "PRF-2108"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2108-01'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_counterparty"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Cross-border trucking between Laredo and Monterrey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "COMERCIALIZADORA TRADE CLEAR, S.A. DE C.V. scores 1.0 against SDN-21666.",
+                "cites": [
+                  "SDN-21666",
+                  "PRF-2108"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -616,7 +1604,127 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 2.744,
+          "latency_s": 2.4913,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2109-01', 'WIR-2109-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Licensed freight broker arranging truckload shipments for US shippers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2109"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2109-01', 'WIR-2109-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Licensed freight broker arranging truckload shipments for US shippers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2109"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -681,7 +1789,125 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2857,
+          "latency_s": 2.0244,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Wholesales consumer electronics accessories to independent retailers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2110",
+                  "WIR-2110-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Wholesales consumer electronics accessories to independent retailers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2110",
+                  "WIR-2110-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -747,7 +1973,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 7.8172,
+          "latency_s": 8.8568,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Cross-border payment services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2111-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Cross-border payment services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2111-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -812,7 +2154,141 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 3.7801,
+          "latency_s": 3.2455,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner",
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Holding company for rental real estate in Miami",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Pedro Ortega Jones scores 1.0 against SDN-58961.",
+                "cites": [
+                  "SDN-58961",
+                  "PRF-2112"
+                ]
+              },
+              {
+                "text": "Pedro Ortega Jones scores 1.0 against SDN-58961.",
+                "cites": [
+                  "SDN-58961",
+                  "PRF-2112"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner",
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Holding company for rental real estate in Miami",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Pedro Ortega Jones scores 1.0 against SDN-58961.",
+                "cites": [
+                  "SDN-58961",
+                  "PRF-2112"
+                ]
+              },
+              {
+                "text": "Pedro Ortega Jones scores 1.0 against SDN-58961.",
+                "cites": [
+                  "SDN-58961",
+                  "PRF-2112"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -888,7 +2364,127 @@
             "outcome"
           ],
           "error": "",
-          "latency_s": 3.3402,
+          "latency_s": 3.3762,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports ceramic and porcelain tile from Mexico and sells to contractors in Florida",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2113-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports ceramic and porcelain tile from Mexico and sells to contractors in Florida",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2113-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -955,7 +2551,127 @@
             "outcome"
           ],
           "error": "",
-          "latency_s": 5.2739,
+          "latency_s": 4.9727,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected rfi, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Distributes skin care and cosmetics brands to pharmacies",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2114-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected rfi, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Distributes skin care and cosmetics brands to pharmacies",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2114-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1020,7 +2736,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 6.4912,
+          "latency_s": 6.6263,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Payment settlement services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2115-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Payment settlement services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2115-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1087,7 +2919,129 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 1.5285,
+          "latency_s": 1.4088,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2116-01'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_counterparty"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Ship agency services for vessels calling at the Port of New York and New Jersey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "GLAVOS SHIPPING FZCO scores 1.0 against SDN-58151.",
+                "cites": [
+                  "SDN-58151",
+                  "PRF-2116"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2116-01'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_counterparty"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Ship agency services for vessels calling at the Port of New York and New Jersey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "GLAVOS SHIPPING FZCO scores 1.0 against SDN-58151.",
+                "cites": [
+                  "SDN-58151",
+                  "PRF-2116"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1155,7 +3109,127 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 3.6385,
+          "latency_s": 3.518,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2117-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Sells scheduling software for clinics on annual subscriptions",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2117"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2117-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Sells scheduling software for clinics on annual subscriptions",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2117"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1220,7 +3294,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.2806,
+          "latency_s": 2.1106,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "bo_cert_stale"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Home health aide services for Medicaid and private-pay clients in Pittsburgh",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Ownership certification is older than 24 months.",
+                "cites": [
+                  "DOC-2118-1"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "bo_cert_stale"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Home health aide services for Medicaid and private-pay clients in Pittsburgh",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Ownership certification is older than 24 months.",
+                "cites": [
+                  "DOC-2118-1"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1285,7 +3475,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 8.3823,
+          "latency_s": 7.3836,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Technology services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2119-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Technology services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2119-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1350,7 +3656,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 2.694,
+          "latency_s": 2.3073,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "entity_not_in_good_standing"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Wholesale bakery supplying bread to restaurants",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Registry status is not active.",
+                "cites": [
+                  "REG-NJ-4414840"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "entity_not_in_good_standing"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Wholesale bakery supplying bread to restaurants",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Registry status is not active.",
+                "cites": [
+                  "REG-NJ-4414840"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1417,7 +3839,127 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 2.1022,
+          "latency_s": 1.8674,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2121-01', 'WIR-2121-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Runs payroll for small businesses in New York and pays their employees by ACH and wire",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2121"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2121-01', 'WIR-2121-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Runs payroll for small businesses in New York and pays their employees by ACH and wire",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2121"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1482,7 +4024,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.5907,
+          "latency_s": 1.3493,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "activity_statement_missing"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Repairs and maintains recreational boats at two marinas in Tampa Bay",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "No expected activity statement on file.",
+                "cites": [
+                  "PRF-2122"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "activity_statement_missing"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Repairs and maintains recreational boats at two marinas in Tampa Bay",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "No expected activity statement on file.",
+                "cites": [
+                  "PRF-2122"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1547,7 +4205,123 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 5.5983,
+          "latency_s": 6.2282,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Trade payment services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2123-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Trade payment services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2123-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1615,7 +4389,129 @@
             "outcome"
           ],
           "error": "",
-          "latency_s": 2.7254,
+          "latency_s": 2.7593,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": "outcome edd"
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected escalate, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Bakery cafe in Fresno selling pastries and coffee",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2124-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": "outcome edd"
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected escalate, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Bakery cafe in Fresno selling pastries and coffee",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2124-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1682,7 +4578,127 @@
             "outcome"
           ],
           "error": "",
-          "latency_s": 3.1475,
+          "latency_s": 3.2822,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports fresh asparagus and blueberries from Peru and sells to grocery distributors in California",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2125-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports fresh asparagus and blueberries from Peru and sells to grocery distributors in California",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2125-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1747,7 +4763,125 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 1.9462,
+          "latency_s": 1.8759,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Sells lumber, drywall and fasteners to contractors in central Pennsylvania",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2126",
+                  "WIR-2126-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Sells lumber, drywall and fasteners to contractors in central Pennsylvania",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2126",
+                  "WIR-2126-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1815,7 +4949,129 @@
             "outcome"
           ],
           "error": "",
-          "latency_s": 1.3391,
+          "latency_s": 1.3927,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got rfi"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Rents tents, staging and furniture for weddings and corporate events",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2127",
+                  "WIR-2127-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got rfi"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Rents tents, staging and furniture for weddings and corporate events",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2127",
+                  "WIR-2127-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1883,7 +5139,129 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 3.8315,
+          "latency_s": 4.0459,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['REG-TX-4414896'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports copper wire and fittings from Mexico for electrical contractors",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Raymundo Perez Uribe scores 1.0 against SDN-41898.",
+                "cites": [
+                  "SDN-41898",
+                  "PRF-2128"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['REG-TX-4414896'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports copper wire and fittings from Mexico for electrical contractors",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Raymundo Perez Uribe scores 1.0 against SDN-41898.",
+                "cites": [
+                  "SDN-41898",
+                  "PRF-2128"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1951,7 +5329,145 @@
             "outcome"
           ],
           "error": "",
-          "latency_s": 2.8806,
+          "latency_s": 2.5998,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got escalate"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner",
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Bakery with two retail stores in San Antonio",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Josefa Carrasco Leyva scores 0.93 against SDN-48035.",
+                "cites": [
+                  "SDN-48035",
+                  "PRF-2129"
+                ]
+              },
+              {
+                "text": "Josefa Carrasco Leyva scores 0.93 against SDN-48035.",
+                "cites": [
+                  "SDN-48035",
+                  "PRF-2129"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got escalate"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner",
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Bakery with two retail stores in San Antonio",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Josefa Carrasco Leyva scores 0.93 against SDN-48035.",
+                "cites": [
+                  "SDN-48035",
+                  "PRF-2129"
+                ]
+              },
+              {
+                "text": "Josefa Carrasco Leyva scores 0.93 against SDN-48035.",
+                "cites": [
+                  "SDN-48035",
+                  "PRF-2129"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2027,7 +5543,127 @@
             "key_evidence"
           ],
           "error": "",
-          "latency_s": 2.6277,
+          "latency_s": 2.6872,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2130-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Medical billing and claims follow-up for physician practices in Pennsylvania",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2130"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2130-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Medical billing and claims follow-up for physician practices in Pennsylvania",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2130"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {

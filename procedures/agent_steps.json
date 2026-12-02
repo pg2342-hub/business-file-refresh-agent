@@ -1,0 +1,253 @@
+{
+ "steps": [
+  {
+   "id": "S1",
+   "does": "Open the customer's file. Read the profile, every document listed in it, and the last 12 months of wire activity.",
+   "tools": [
+    "open_customer_file",
+    "read_document"
+   ],
+   "evidence": [
+    "Customer profile",
+    "Full document list with DOC ids",
+    "Every document by DOC id",
+    "12 months of wire activity (incoming and outgoing)"
+   ],
+   "decision_rule": "Call read_document on every DOC id in the list before moving to S2. This is shadow mode: nothing in the customer file is changed, and every request, referral and outcome goes only into the memo for the analyst review queue."
+  },
+  {
+   "id": "S2",
+   "does": "Confirm the business is in good standing by searching the state business registry for the customer's legal name.",
+   "tools": [
+    "search_state_registry"
+   ],
+   "evidence": [
+    "Customer legal name from the profile or formation documents",
+    "Registry status, officers and filing history",
+    "12 months of wire activity, to show whether the account is still moving money"
+   ],
+   "decision_rule": "If the registry shows the entity as anything other than active (for example revoked, forfeited, dissolved or inactive) and the account is still moving money, refer the file to investigations (outcome: escalate). Keep the registry officers and managers for S3 and S4."
+  },
+  {
+   "id": "S3",
+   "does": "Confirm ownership. Check the date of the beneficial ownership certification, then compare its owners and control person with the officers, managers and members in the registry.",
+   "tools": [
+    "read_document",
+    "search_state_registry"
+   ],
+   "evidence": [
+    "Beneficial ownership certification (DOC id) and its date",
+    "Registry officers, managers and members from S2"
+   ],
+   "decision_rule": "If the certification is dated before 2024-11-30 (more than 24 months before the 2026-11-30 review date), request a new one (rfi). If a manager or member in the registry is not on the certification, treat it as a change of control and request an updated certification (rfi), unless S4 finds that person is a sanctions match, in which case S4 governs."
+  },
+  {
+   "id": "S4",
+   "does": "Screen every owner, every registry officer and every wire counterparty against the OFAC SDN list, then judge each candidate hit against the identifying facts on file.",
+   "tools": [
+    "screen_sanctions"
+   ],
+   "evidence": [
+    "Owners and control person from the certification",
+    "Registry officers, managers and members",
+    "Wire counterparties and their countries from the wire activity",
+    "Identifying facts on file (country, date of birth, address)",
+    "SDN candidate entries with programs, addresses and remarks"
+   ],
+   "decision_rule": "A name score alone is not a match. If the name matches and the country matches, refer to investigations (escalate) and stop the refresh. If the name matches but the facts on file clearly point to a different person or company (different country, different date of birth), clear it and record why."
+  },
+  {
+   "id": "S5",
+   "does": "Describe what the business does in one or two sentences, based on the documents and not only on the business stated in the profile.",
+   "tools": [
+    "read_document"
+   ],
+   "evidence": [
+    "Documents in the file (DOC ids), such as formation papers, licenses, invoices, the website capture and the expected activity statement",
+    "Profile stated business, for comparison only"
+   ],
+   "decision_rule": "Every part of the description must come from a document read in S1 and be cited by its DOC id. The profile alone is not enough."
+  },
+  {
+   "id": "S6",
+   "does": "Compare the actual wire activity with the expected activity statement: whether a statement exists, the total outgoing volume, the countries involved, and whether the activity fits the business.",
+   "tools": [
+    "read_document",
+    "lookup_bank"
+   ],
+   "evidence": [
+    "Expected activity statement (DOC id), with its expected monthly outgoing amount and expected countries",
+    "12 months of wire activity, with each counterparty bank and its country",
+    "Any explanation letters on file (DOC ids)",
+    "Business description from S5"
+   ],
+   "decision_rule": "If there is no statement, request one (rfi). If total outgoing wires over 12 months are above 150% of 12 times the expected monthly outgoing amount, or any wire involves a bank in a country not in the statement, note the explaining letter if one is on file, otherwise request an explanation (rfi). If the activity does not fit the business at all, refer to investigations (escalate) instead of asking the customer."
+  },
+  {
+   "id": "S7",
+   "does": "Decide whether the account serves a foreign financial institution, meaning the customer moves money for a foreign bank, exchange house, money transmitter or digital asset exchange, or for that institution's customers.",
+   "tools": [
+    "lookup_bank",
+    "read_document"
+   ],
+   "evidence": [
+    "Wire details: originator, beneficiary, banks, and 'for further credit to' / 'on behalf of' references",
+    "Documents describing settlement or payout arrangements (DOC ids)",
+    "GLEIF legal entity record for the foreign bank, when its identity needs confirming"
+   ],
+   "decision_rule": "Paying a foreign supplier through its bank is a normal trade payment and does not count. It counts if there are wires 'for further credit to' or 'on behalf of' such an institution, settlement for it, or payouts to its customers' payees; then refer for enhanced due diligence on the foreign institution under 31 CFR 1010.610 (edd)."
+  },
+  {
+   "id": "S8",
+   "does": "Set the outcome from the findings of S2 to S7.",
+   "tools": [],
+   "evidence": [
+    "Findings and citations from S2 to S7"
+   ],
+   "decision_rule": "Outcomes in priority order: escalate (a sanctions match with agreeing facts, an entity not in good standing while transacting, or activity that does not fit the business), then edd (the account serves a foreign financial institution), then rfi (stale certification, missing statement, unexplained volume, unexplained country, or change of control), then complete (nothing to ask). When more than one applies, the first in this order wins."
+  },
+  {
+   "id": "S9",
+   "does": "Set the risk rating from the outcome.",
+   "tools": [],
+   "evidence": [
+    "Outcome from S8",
+    "Wire countries and corridors from the wire activity"
+   ],
+   "decision_rule": "escalate and edd are high, and rfi is medium. complete is low unless the activity involves a higher-risk corridor, in which case it is medium."
+  },
+  {
+   "id": "S10",
+   "does": "Write the refresh memo for the analyst review queue.",
+   "tools": [],
+   "evidence": [
+    "Every record read or returned in S1 to S9, cited by its id"
+   ],
+   "decision_rule": "Every sentence cites the ids of the records it relies on. Do not state any fact that was not read in a record."
+  }
+ ],
+ "questions": [
+  {
+   "step": "S2",
+   "question": "What counts as 'still moving money'? Is it any wire in the 12-month window, any wire after the date of the non-active status, or only recent activity?",
+   "why_it_matters": "An entity that went non-active mid-year with older wires could reasonably be escalated or not.",
+   "default_until_answered": "Treat any wire, incoming or outgoing, dated on or after the date the registry shows the non-active status as moving money. If no status date is available, treat any wire in the 12-month window as moving money."
+  },
+  {
+   "step": "S2",
+   "question": "What outcome applies when the entity is non-active but the account is not moving money?",
+   "why_it_matters": "The procedure only says what to do when both are true. S8 does not list a non-active, dormant entity under any outcome.",
+   "default_until_answered": "Do not escalate. Treat the status as unexplained and set rfi, asking for an explanation of the registry status, and state the status in the memo with its citation."
+  },
+  {
+   "step": "S2",
+   "question": "Which registry statuses count as 'active'? For example: 'delinquent', 'past due', 'pending', 'administratively suspended', or 'good standing' shown under a different label.",
+   "why_it_matters": "The list of non-active examples is not exhaustive, and states use different status words.",
+   "default_until_answered": "Treat any status other than an explicit 'active' or 'good standing' as non-active, and quote the exact status in the memo."
+  },
+  {
+   "step": "S2",
+   "question": "What should the agent do when the registry returns no match, several matches, a near-match name, or the entity is formed in one state and registered in others?",
+   "why_it_matters": "Good standing and the officer list for S3 and S4 depend on picking the right registry record.",
+   "default_until_answered": "Use only a record whose name and identifying details match the formation documents on file. If none matches exactly, do not assume good standing. Record the result and set rfi for proof of good standing."
+  },
+  {
+   "step": "S3",
+   "question": "What happens if there is no beneficial ownership certification on file at all?",
+   "why_it_matters": "The procedure covers an old certification but not a missing one. A missing one also blocks the owner comparison and owner screening.",
+   "default_until_answered": "Treat it like a stale certification and request one (rfi). Still screen the registry officers in S4."
+  },
+  {
+   "step": "S3",
+   "question": "Do registry officers with other titles (for example president, secretary, director, registered agent) who are not on the certification count as a change of control, or only managers and members? And what if a certified owner does not appear in the registry?",
+   "why_it_matters": "The text says to compare 'officers and managers' but defines change of control only for a 'manager or member'.",
+   "default_until_answered": "Treat any registry officer, manager or member with control authority who is not on the certification as a change of control (rfi). Record certified owners missing from the registry in the memo as an observation, without making it a separate rfi reason."
+  },
+  {
+   "step": "S3",
+   "question": "Which date on the certification governs: the signature date, the effective date, or the date it was received?",
+   "why_it_matters": "A certification near the 2024-11-30 cutoff can pass or fail depending on which date is used.",
+   "default_until_answered": "Use the earliest date shown on the certification."
+  },
+  {
+   "step": "S4",
+   "question": "Does 'every wire counterparty' include incoming-wire originators, the counterparty banks and intermediary banks, and the customer itself?",
+   "why_it_matters": "The screening scope decides whether a hit can be missed.",
+   "default_until_answered": "Screen both originators and beneficiaries for incoming and outgoing wires, their banks, and the customer's legal name. Record the scope in the memo."
+  },
+  {
+   "step": "S4",
+   "question": "How should a name match be handled when the country on file is missing, the SDN entry lists several countries, or the country agrees but other facts (such as date of birth) differ?",
+   "why_it_matters": "The procedure only covers name plus country agreeing (escalate) and facts clearly pointing to a different party (clear).",
+   "default_until_answered": "Clear a hit only when facts on file clearly point to a different party. Otherwise, if any listed SDN country matches, escalate. If the facts are insufficient, do not clear: record the hit as unresolved, set rfi for the missing identifiers, and flag it for the analyst."
+  },
+  {
+   "step": "S4",
+   "question": "When a sanctions match stops the refresh, should the agent still complete the other steps and record their findings, or go straight to outcome, rating and memo?",
+   "why_it_matters": "'Stop the refresh' conflicts with S8 to S10, which still need an outcome, a rating and a memo.",
+   "default_until_answered": "Stop further analysis. Set escalate and high, and write the memo covering the match and the work done up to that point."
+  },
+  {
+   "step": "S5",
+   "question": "If the documents describe a different business from the one stated in the profile, is that only a note, an rfi, or evidence that the activity 'does not fit the business'?",
+   "why_it_matters": "A mismatch could change the outcome, but the procedure only says to describe the business from the documents.",
+   "default_until_answered": "Describe the business from the documents, state the mismatch in the memo with citations, and use the document-based description when judging fit in S6."
+  },
+  {
+   "step": "S6",
+   "question": "If the account has fewer than 12 months of history, or the expected amount is given as a range, an annual figure or a different currency, how should the 150% test be computed?",
+   "why_it_matters": "The test assumes one monthly figure and 12 full months.",
+   "default_until_answered": "Compare against expected monthly times the number of months with activity on file. Use the top of a range, convert an annual figure to monthly by dividing by 12, and show the calculation in the memo."
+  },
+  {
+   "step": "S6",
+   "question": "Does the country test cover incoming wires and intermediary banks, or only the beneficiary bank on outgoing wires? And is the United States implied in the statement's country list?",
+   "why_it_matters": "The text says 'any wire with a bank in a country', which can be read narrowly or broadly.",
+   "default_until_answered": "Check incoming and outgoing wires and every bank named on the wire. Treat the United States as expected only if the statement names it or describes domestic activity."
+  },
+  {
+   "step": "S6",
+   "question": "What makes an explanation letter adequate: must it be from the customer, dated, covering this period, and plausible?",
+   "why_it_matters": "The procedure says to note a letter if it explains the activity, but sets no standard for what counts as an explanation.",
+   "default_until_answered": "Accept a letter only if it names the volume or country in question and covers the review period. Otherwise set rfi."
+  },
+  {
+   "step": "S6",
+   "question": "What test defines activity that 'does not fit the business at all', as opposed to activity that is merely unexplained?",
+   "why_it_matters": "This line decides between escalate and rfi, and only one example is given.",
+   "default_until_answered": "Escalate when the counterparties or volumes have no plausible link to the documented business, as in the example. When the agent is unsure, escalate and give the reasoning in the memo for the analyst."
+  },
+  {
+   "step": "S7",
+   "question": "How should the agent confirm the identity of a foreign exchange house, money transmitter or digital asset exchange that has no BIC or GLEIF record? And does a US branch or subsidiary of a foreign bank count as foreign?",
+   "why_it_matters": "lookup_bank only covers BIC-identified entities, and the 'foreign' status decides edd.",
+   "default_until_answered": "If the documents or wire details indicate the counterparty is a foreign financial institution of any listed type, treat it as one even without a GLEIF record. Treat a foreign bank's US branch as foreign, and note in the memo that identity was not confirmed."
+  },
+  {
+   "step": "S7",
+   "question": "Is paying a foreign exchange house, money transmitter or digital asset exchange for its own services (as a supplier) a normal trade payment, or does it count as serving it?",
+   "why_it_matters": "The supplier exception is written for paying a supplier through its bank, not for a supplier that is itself a financial institution.",
+   "default_until_answered": "Treat it as a trade payment only if invoices or contracts on file show the institution is the supplier. Otherwise set edd."
+  },
+  {
+   "step": "S9",
+   "question": "What is a 'higher-risk corridor'? Is there a country list, or a standard such as FATF lists or the bank's country risk ratings?",
+   "why_it_matters": "It decides between low and medium for complete files, and the term is undefined.",
+   "default_until_answered": "Rate a complete file medium if any wire involves a bank outside the United States, and name the countries in the memo for the analyst."
+  },
+  {
+   "step": "S10",
+   "question": "How should the memo cite records that have no DOC id, such as registry search results, SDN screening results, GLEIF records and individual wires?",
+   "why_it_matters": "Every sentence must cite record ids, but only documents are defined with ids.",
+   "default_until_answered": "Cite the identifier the tool returns (registry filing number, SDN entry id, LEI, wire reference). If there is none, cite the tool name, the query and the date."
+  },
+  {
+   "step": "S1",
+   "question": "Is the 12-month activity window the 12 months before the 2026-11-30 review date, or the 12 months the case system returns when the file is opened?",
+   "why_it_matters": "The volume test and the country test depend on the window.",
+   "default_until_answered": "Use the 12 months ending on 2026-11-30 if the data allows. Otherwise use what the system returns and state the actual date range in the memo."
+  }
+ ],
+ "compiled_by": "claude-opus-5-5",
+ "cost_usd": 0.1674
+}
