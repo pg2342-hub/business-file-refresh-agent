@@ -1,0 +1,23 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Tests (portal, connector on all three layouts, guardrails, baseline)
+        run: python -m pytest -q tests
+      - name: Fixed selectors on every layout (no model)
+        run: for l in v1 v2 v3; do python scripts/pull_files.py --layout $l --repair none; done
+      - name: Rules baseline (expected NO-GO)
+        run: golive run golive.yml --agent agent:rules_agent --out reports/rules || true
+      - name: Gate on the recorded Claude runs
+        if: hashFiles('runs/claude/run_v3.jsonl') != ''
+        run: golive run golive.yml --agent agent:claude_replay --out reports/claude

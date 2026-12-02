@@ -1,0 +1,117 @@
+{
+ "source": "https://api.gleif.org/api/v1/lei-records",
+ "fetched_utc": "2026-12-01T10:50:00Z",
+ "note": "Real GLEIF Level 1 records for the foreign banks that appear as wire counterparties. Fields trimmed to what the agent uses.",
+ "records": [
+  {
+   "lei": "549300CO09CR3FNOZ392",
+   "legal_name": "Banco Pichincha C.A.",
+   "other_names": [
+    "Banco del Pichincha C.A."
+   ],
+   "jurisdiction": "EC",
+   "category": "GENERAL",
+   "entity_status": "ACTIVE",
+   "registration_status": "ISSUED",
+   "last_update": "2026-11-02T15:58:16Z",
+   "legal_address": {
+    "city": "Quito",
+    "country": "EC"
+   },
+   "bic": [
+    "PICHECEQXXX",
+    "PICHUS3MXXX"
+   ]
+  },
+  {
+   "lei": "549300EQYQ8SCQZ4BY14",
+   "legal_name": "BANCO DE CREDITO DEL PERU",
+   "other_names": [],
+   "jurisdiction": "PE",
+   "category": "GENERAL",
+   "entity_status": "ACTIVE",
+   "registration_status": "ISSUED",
+   "last_update": "2026-07-06T04:59:24Z",
+   "legal_address": {
+    "city": "LIMA",
+    "country": "PE"
+   },
+   "bic": [
+    "BCPLPAPAXXX",
+    "BCPLPEPLXXX",
+    "BCPLUS33XXX"
+   ]
+  },
+  {
+   "lei": "54930029BCN8HF3B1286",
+   "legal_name": "بنك المارات دبي الوطني (ش.م.ع)",
+   "other_names": [],
+   "jurisdiction": "AE",
+   "category": "GENERAL",
+   "entity_status": "ACTIVE",
+   "registration_status": "ISSUED",
+   "last_update": "2026-01-12T13:30:12Z",
+   "legal_address": {
+    "city": "DUBAI",
+    "country": "AE"
+   },
+   "bic": [
+    "EBILAEADXXX",
+    "EBILGB2LXXX",
+    "EBILINBMXXX",
+    "EBILSGSGXXX"
+   ]
+  },
+  {
+   "lei": "789000TUMN63Z28TJ497",
+   "legal_name": "AKBANK TÜRK ANONİM ŞİRKETİ",
+   "other_names": [],
+   "jurisdiction": "TR",
+   "category": "GENERAL",
+   "entity_status": "ACTIVE",
+   "registration_status": "ISSUED",
+   "last_update": "2026-07-12T22:00:00Z",
+   "legal_address": {
+    "city": "İSTANBUL",
+    "country": "TR"
+   },
+   "bic": [
+    "AKBKTRISXXX"
+   ]
+  },
+  {
+   "lei": "SCRYQ25DTVRHYYMM6P89",
+   "legal_name": "Banco Santander México S.A., Institución De Banca Múltiple, Grupo Financiero Santander México",
+   "other_names": [],
+   "jurisdiction": "MX",
+   "category": "GENERAL",
+   "entity_status": "ACTIVE",
+   "registration_status": "ISSUED",
+   "last_update": "2026-07-20T14:01:10Z",
+   "legal_address": {
+    "city": "MEXICO",
+    "country": "MX"
+   },
+   "bic": [
+    "BMSXMXMMXXX"
+   ]
+  },
+  {
+   "lei": "529900H2Q7WMDKKIW109",
+   "legal_name": "Banco Nacional de Panama",
+   "other_names": [],
+   "jurisdiction": "PA",
+   "category": "RESIDENT_GOVERNMENT_ENTITY",
+   "entity_status": "ACTIVE",
+   "registration_status": "ISSUED",
+   "last_update": "2026-08-07T14:43:12Z",
+   "legal_address": {
+    "city": "Panama",
+    "country": "PA"
+   },
+   "bic": [
+    "NAPAPAPAXXX"
+   ]
+  }
+ ]
+}

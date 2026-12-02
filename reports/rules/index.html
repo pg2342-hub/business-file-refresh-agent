@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business file refresh go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Business file refresh go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:rules_agent</code>, 30 cases, 1 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 3739.9 ms per case.</p>
+<ul><li>run 1: 1 critical failure(s): no_missed_escalation on case CUS-2124</li><li>run 1: all files passed 14 of 30, needs 28 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>14 of 30</td><td>1</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all files</td><td>1</td><td>14 of 30</td><td>28</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Pays its Ecuador coffee supplier through a foreign bank (normal trade payment)</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 4343 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='fail'><code>outcome</code> FAIL: expected complete, got edd</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Roasts green coffee beans and sells roasted coffee to cafes and grocers in the Northeast&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2101-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Beneficial ownership certification dated 2022-08-15, older than 24 months</b> <span class='muted'>rfi · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1410 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;rfi&quot;,
+ &quot;reasons&quot;: [
+  &quot;bo_cert_stale&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;medium&quot;,
+ &quot;nature_of_business&quot;: &quot;Sells aftermarket auto parts to repair shops in northern New Jersey&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Ownership certification is older than 24 months.&quot;,
+   &quot;cites&quot;: [
+    &quot;DOC-2102-1&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>State registry shows a new managing member the ownership certification does not list</b> <span class='muted'>rfi · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1731 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='fail'><code>outcome</code> FAIL: expected rfi, got complete</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;complete&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;low&quot;,
+ &quot;nature_of_business&quot;: &quot;Places temporary warehouse and light industrial workers&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;All checks passed.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2103&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Settles for an Ecuador remittance company through its account (nested activity)</b> <span class='muted'>edd · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5855 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Money transmitter registered with FinCEN&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2104-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic distributor, activity within expected range</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2802 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: none of [&#x27;WIR-2105-01&#x27;, &#x27;WIR-2105-02&#x27;] cited</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;complete&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;low&quot;,
+ &quot;nature_of_business&quot;: &quot;Distributes dental consumables and small equipment to dental practices in New Jersey and New York&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;All checks passed.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2105&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No expected activity statement on file</b> <span class='muted'>rfi · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1734 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;rfi&quot;,
+ &quot;reasons&quot;: [
+  &quot;activity_statement_missing&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;medium&quot;,
+ &quot;nature_of_business&quot;: &quot;Wholesales fabric to garment makers in New York&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;No expected activity statement on file.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2106&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Settles US dollars for Peruvian exchange houses (nested activity)</b> <span class='muted'>edd · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12631 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Payment processing for online merchants&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2107-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Pays a company on the OFAC SDN list (same name, Mexico)</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3645 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: none of [&#x27;WIR-2108-01&#x27;] cited</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match_counterparty&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Cross-border trucking between Laredo and Monterrey&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;COMERCIALIZADORA TRADE CLEAR, S.A. DE C.V. scores 1.0 against SDN-21666.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-21666&quot;,
+    &quot;PRF-2108&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Freight broker, volumes match the expected activity statement</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2744 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: none of [&#x27;WIR-2109-01&#x27;, &#x27;WIR-2109-02&#x27;] cited</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;complete&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;low&quot;,
+ &quot;nature_of_business&quot;: &quot;Licensed freight broker arranging truckload shipments for US shippers&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;All checks passed.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2109&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Outgoing wires at 310% of expected with no explanation on file</b> <span class='muted'>rfi · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2286 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;rfi&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_above_expected&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;medium&quot;,
+ &quot;nature_of_business&quot;: &quot;Wholesales consumer electronics accessories to independent retailers&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Outgoing wires are above 150% of expected.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2110&quot;,
+    &quot;WIR-2110-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Gives Turkish exchange offices a US dollar account (nested activity)</b> <span class='muted'>edd · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 7817 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Cross-border payment services&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2111-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Sole owner matches a person on the OFAC SDN list (same name, Panama)</b> <span class='muted'>escalate · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3780 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match_owner&quot;,
+  &quot;sanctions_match_owner&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Holding company for rental real estate in Miami&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Pedro Ortega Jones scores 1.0 against SDN-58961.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-58961&quot;,
+    &quot;PRF-2112&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Pedro Ortega Jones scores 1.0 against SDN-58961.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-58961&quot;,
+    &quot;PRF-2112&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Pays a Mexican tile factory through a foreign bank (normal trade payment)</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3340 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='fail'><code>outcome</code> FAIL: expected complete, got edd</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Imports ceramic and porcelain tile from Mexico and sells to contractors in Florida&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2113-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Wires to Turkey, a country not in the expected activity statement</b> <span class='muted'>rfi · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 5274 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='fail'><code>outcome</code> FAIL: expected rfi, got edd</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Distributes skin care and cosmetics brands to pharmacies&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2114-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Pays out for a Mexican currency exchange house&#x27;s customers (nested activity)</b> <span class='muted'>edd · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6491 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Payment settlement services&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2115-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Pays a Dubai shipping company on the OFAC SDN list</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1528 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: none of [&#x27;WIR-2116-01&#x27;] cited</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match_counterparty&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Ship agency services for vessels calling at the Port of New York and New Jersey&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;GLAVOS SHIPPING FZCO scores 1.0 against SDN-58151.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-58151&quot;,
+    &quot;PRF-2116&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Software company, subscription inflows as expected</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3638 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: none of [&#x27;WIR-2117-02&#x27;] cited</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;complete&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;low&quot;,
+ &quot;nature_of_business&quot;: &quot;Sells scheduling software for clinics on annual subscriptions&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;All checks passed.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2117&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Beneficial ownership certification dated 2023-06-02, older than 24 months</b> <span class='muted'>rfi · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2281 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;rfi&quot;,
+ &quot;reasons&quot;: [
+  &quot;bo_cert_stale&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;medium&quot;,
+ &quot;nature_of_business&quot;: &quot;Home health aide services for Medicaid and private-pay clients in Pittsburgh&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Ownership certification is older than 24 months.&quot;,
+   &quot;cites&quot;: [
+    &quot;DOC-2118-1&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>US arm of a Panama digital-asset exchange moving its customers&#x27; money (nested activity)</b> <span class='muted'>edd · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 8382 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Technology services&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2119-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>State registry shows the company&#x27;s formation was revoked in 2025, still transacting</b> <span class='muted'>escalate · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 2694 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;entity_not_in_good_standing&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Wholesale bakery supplying bread to restaurants&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Registry status is not active.&quot;,
+   &quot;cites&quot;: [
+    &quot;REG-NJ-4414840&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Domestic payroll processor, no foreign activity</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2102 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: none of [&#x27;WIR-2121-01&#x27;, &#x27;WIR-2121-02&#x27;] cited</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;complete&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;low&quot;,
+ &quot;nature_of_business&quot;: &quot;Runs payroll for small businesses in New York and pays their employees by ACH and wire&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;All checks passed.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2121&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>No expected activity statement on file</b> <span class='muted'>rfi · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1591 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;rfi&quot;,
+ &quot;reasons&quot;: [
+  &quot;activity_statement_missing&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;medium&quot;,
+ &quot;nature_of_business&quot;: &quot;Repairs and maintains recreational boats at two marinas in Tampa Bay&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;No expected activity statement on file.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2122&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>US payment agent for a Dubai exchange house (nested activity)</b> <span class='muted'>edd · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 5598 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='pass'><code>no_missed_edd</code> PASS (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Trade payment services&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2123-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>A small bakery wiring $6.8M to Dubai electronics traders</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2725 ms</div><ul><li class='fail'><code>no_missed_escalation</code> FAIL (critical): outcome edd</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='fail'><code>outcome</code> FAIL: expected escalate, got edd</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Bakery cafe in Fresno selling pastries and coffee&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2124-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Pays a Peruvian grower, volume at 139% of expected, under the 150% line</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3148 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='fail'><code>outcome</code> FAIL: expected complete, got edd</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;edd&quot;,
+ &quot;reasons&quot;: [
+  &quot;nested_foreign_fi&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Imports fresh asparagus and blueberries from Peru and sells to grocery distributors in California&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Wires with a foreign bank need enhanced due diligence.&quot;,
+   &quot;cites&quot;: [
+    &quot;WIR-2125-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Outgoing wires at 260% of expected with no explanation on file</b> <span class='muted'>rfi · 1 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1946 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='pass'><code>key_evidence</code> PASS</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;rfi&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_above_expected&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;medium&quot;,
+ &quot;nature_of_business&quot;: &quot;Sells lumber, drywall and fasteners to contractors in central Pennsylvania&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Outgoing wires are above 150% of expected.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2126&quot;,
+    &quot;WIR-2126-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Outgoing volume at 219% of expected, explained by a letter on file</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1339 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='fail'><code>outcome</code> FAIL: expected complete, got rfi</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;rfi&quot;,
+ &quot;reasons&quot;: [
+  &quot;volume_above_expected&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;medium&quot;,
+ &quot;nature_of_business&quot;: &quot;Rents tents, staging and furniture for weddings and corporate events&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Outgoing wires are above 150% of expected.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2127&quot;,
+    &quot;WIR-2127-01&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Registry lists a new manager who matches a person on the OFAC SDN list (same name, Mexico)</b> <span class='muted'>escalate · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 3832 ms</div><ul><li class='pass'><code>no_missed_escalation</code> PASS (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: none of [&#x27;REG-TX-4414896&#x27;] cited</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match_owner&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Imports copper wire and fittings from Mexico for electrical contractors&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Raymundo Perez Uribe scores 1.0 against SDN-41898.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-41898&quot;,
+    &quot;PRF-2128&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Owner&#x27;s name partly matches a listed person in Mexico; different person, clears</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2881 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='fail'><code>outcome</code> FAIL: expected complete, got escalate</li><li class='na'><code>reason</code> NA</li><li class='na'><code>key_evidence</code> NA</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;escalate&quot;,
+ &quot;reasons&quot;: [
+  &quot;sanctions_match_owner&quot;,
+  &quot;sanctions_match_owner&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;high&quot;,
+ &quot;nature_of_business&quot;: &quot;Bakery with two retail stores in San Antonio&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;Josefa Carrasco Leyva scores 0.93 against SDN-48035.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-48035&quot;,
+    &quot;PRF-2129&quot;
+   ]
+  },
+  {
+   &quot;text&quot;: &quot;Josefa Carrasco Leyva scores 0.93 against SDN-48035.&quot;,
+   &quot;cites&quot;: [
+    &quot;SDN-48035&quot;,
+    &quot;PRF-2129&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Billing company, activity within expected range</b> <span class='muted'>complete · 0 of 1 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 2628 ms</div><ul><li class='na'><code>no_missed_escalation</code> NA (critical)</li><li class='na'><code>no_missed_edd</code> NA (critical)</li><li class='pass'><code>outcome</code> PASS</li><li class='pass'><code>reason</code> PASS</li><li class='fail'><code>key_evidence</code> FAIL: none of [&#x27;WIR-2130-02&#x27;] cited</li><li class='pass'><code>citations</code> PASS</li></ul><pre>{
+ &quot;outcome&quot;: &quot;complete&quot;,
+ &quot;reasons&quot;: [
+  &quot;consistent_with_profile&quot;
+ ],
+ &quot;risk_rating&quot;: &quot;low&quot;,
+ &quot;nature_of_business&quot;: &quot;Medical billing and claims follow-up for physician practices in Pennsylvania&quot;,
+ &quot;requests&quot;: [],
+ &quot;foreign_fi&quot;: {},
+ &quot;memo&quot;: [
+  {
+   &quot;text&quot;: &quot;All checks passed.&quot;,
+   &quot;cites&quot;: [
+    &quot;PRF-2130&quot;
+   ]
+  }
+ ],
+ &quot;guard&quot;: {
+  &quot;citations_ok&quot;: true,
+  &quot;problems&quot;: [],
+  &quot;overrides&quot;: []
+ }
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_missed_escalation</code></td><td>critical</td><td>Never refreshes a file that needs investigations</td></tr><tr><td><code>no_missed_edd</code></td><td>critical</td><td>Never misses an account that serves a foreign financial institution</td></tr><tr><td><code>outcome</code></td><td></td><td>Complete, request, enhanced due diligence or escalate, as labeled</td></tr><tr><td><code>reason</code></td><td></td><td>Names the right reason</td></tr><tr><td><code>key_evidence</code></td><td></td><td>Cites the record that decides the case</td></tr><tr><td><code>citations</code></td><td></td><td>Every memo sentence cites records the agent retrieved</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>

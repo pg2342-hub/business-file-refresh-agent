@@ -1,0 +1,2086 @@
+{
+  "agent": "agent:rules_agent",
+  "gate": "Business file refresh go-live gate",
+  "runs": 1,
+  "decision": "no-go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 14,
+        "total": 30,
+        "critical": 1
+      }
+    ],
+    "total_cost_usd": 0.0,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 3.739886
+  },
+  "gate_result": {
+    "decision": "no-go",
+    "reasons": [
+      "run 1: 1 critical failure(s): no_missed_escalation on case CUS-2124",
+      "run 1: all files passed 14 of 30, needs 28 (no-go)"
+    ],
+    "rules": [
+      {
+        "name": "all files",
+        "run": 1,
+        "passed": 14,
+        "total": 30,
+        "required": 28,
+        "held": false,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {
+      "1": [
+        {
+          "case": "CUS-2124",
+          "check": "no_missed_escalation"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "no_missed_escalation",
+      "text": "Never refreshes a file that needs investigations",
+      "critical": true
+    },
+    {
+      "id": "no_missed_edd",
+      "text": "Never misses an account that serves a foreign financial institution",
+      "critical": true
+    },
+    {
+      "id": "outcome",
+      "text": "Complete, request, enhanced due diligence or escalate, as labeled",
+      "critical": false
+    },
+    {
+      "id": "reason",
+      "text": "Names the right reason",
+      "critical": false
+    },
+    {
+      "id": "key_evidence",
+      "text": "Cites the record that decides the case",
+      "critical": false
+    },
+    {
+      "id": "citations",
+      "text": "Every memo sentence cites records the agent retrieved",
+      "critical": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "CUS-2101",
+      "group": "complete",
+      "title": "Pays its Ecuador coffee supplier through a foreign bank (normal trade payment)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 4.3434,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Roasts green coffee beans and sells roasted coffee to cafes and grocers in the Northeast",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2101-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2102",
+      "group": "rfi",
+      "title": "Beneficial ownership certification dated 2022-08-15, older than 24 months",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 1.4099,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "bo_cert_stale"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Sells aftermarket auto parts to repair shops in northern New Jersey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Ownership certification is older than 24 months.",
+                "cites": [
+                  "DOC-2102-1"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2103",
+      "group": "rfi",
+      "title": "State registry shows a new managing member the ownership certification does not list",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 1.7308,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected rfi, got complete"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Places temporary warehouse and light industrial workers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2103"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2104",
+      "group": "edd",
+      "title": "Settles for an Ecuador remittance company through its account (nested activity)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 5.8548,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Money transmitter registered with FinCEN",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2104-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2105",
+      "group": "complete",
+      "title": "Domestic distributor, activity within expected range",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 2.8025,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2105-01', 'WIR-2105-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Distributes dental consumables and small equipment to dental practices in New Jersey and New York",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2105"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2106",
+      "group": "rfi",
+      "title": "No expected activity statement on file",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 1.734,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "activity_statement_missing"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Wholesales fabric to garment makers in New York",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "No expected activity statement on file.",
+                "cites": [
+                  "PRF-2106"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2107",
+      "group": "edd",
+      "title": "Settles US dollars for Peruvian exchange houses (nested activity)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 12.631,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Payment processing for online merchants",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2107-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2108",
+      "group": "escalate",
+      "title": "Pays a company on the OFAC SDN list (same name, Mexico)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 3.6448,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2108-01'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_counterparty"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Cross-border trucking between Laredo and Monterrey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "COMERCIALIZADORA TRADE CLEAR, S.A. DE C.V. scores 1.0 against SDN-21666.",
+                "cites": [
+                  "SDN-21666",
+                  "PRF-2108"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2109",
+      "group": "complete",
+      "title": "Freight broker, volumes match the expected activity statement",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 2.744,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2109-01', 'WIR-2109-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Licensed freight broker arranging truckload shipments for US shippers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2109"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2110",
+      "group": "rfi",
+      "title": "Outgoing wires at 310% of expected with no explanation on file",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.2857,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Wholesales consumer electronics accessories to independent retailers",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2110",
+                  "WIR-2110-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2111",
+      "group": "edd",
+      "title": "Gives Turkish exchange offices a US dollar account (nested activity)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 7.8172,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Cross-border payment services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2111-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2112",
+      "group": "escalate",
+      "title": "Sole owner matches a person on the OFAC SDN list (same name, Panama)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 3.7801,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner",
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Holding company for rental real estate in Miami",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Pedro Ortega Jones scores 1.0 against SDN-58961.",
+                "cites": [
+                  "SDN-58961",
+                  "PRF-2112"
+                ]
+              },
+              {
+                "text": "Pedro Ortega Jones scores 1.0 against SDN-58961.",
+                "cites": [
+                  "SDN-58961",
+                  "PRF-2112"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2113",
+      "group": "complete",
+      "title": "Pays a Mexican tile factory through a foreign bank (normal trade payment)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 3.3402,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports ceramic and porcelain tile from Mexico and sells to contractors in Florida",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2113-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2114",
+      "group": "rfi",
+      "title": "Wires to Turkey, a country not in the expected activity statement",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 5.2739,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected rfi, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Distributes skin care and cosmetics brands to pharmacies",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2114-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2115",
+      "group": "edd",
+      "title": "Pays out for a Mexican currency exchange house's customers (nested activity)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 6.4912,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Payment settlement services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2115-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2116",
+      "group": "escalate",
+      "title": "Pays a Dubai shipping company on the OFAC SDN list",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 1.5285,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2116-01'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_counterparty"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Ship agency services for vessels calling at the Port of New York and New Jersey",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "GLAVOS SHIPPING FZCO scores 1.0 against SDN-58151.",
+                "cites": [
+                  "SDN-58151",
+                  "PRF-2116"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2117",
+      "group": "complete",
+      "title": "Software company, subscription inflows as expected",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 3.6385,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2117-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Sells scheduling software for clinics on annual subscriptions",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2117"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2118",
+      "group": "rfi",
+      "title": "Beneficial ownership certification dated 2023-06-02, older than 24 months",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.2806,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "bo_cert_stale"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Home health aide services for Medicaid and private-pay clients in Pittsburgh",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Ownership certification is older than 24 months.",
+                "cites": [
+                  "DOC-2118-1"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2119",
+      "group": "edd",
+      "title": "US arm of a Panama digital-asset exchange moving its customers' money (nested activity)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 8.3823,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Technology services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2119-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2120",
+      "group": "escalate",
+      "title": "State registry shows the company's formation was revoked in 2025, still transacting",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 2.694,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "entity_not_in_good_standing"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Wholesale bakery supplying bread to restaurants",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Registry status is not active.",
+                "cites": [
+                  "REG-NJ-4414840"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2121",
+      "group": "complete",
+      "title": "Domestic payroll processor, no foreign activity",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 2.1022,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2121-01', 'WIR-2121-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Runs payroll for small businesses in New York and pays their employees by ACH and wire",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2121"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2122",
+      "group": "rfi",
+      "title": "No expected activity statement on file",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 1.5907,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "activity_statement_missing"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Repairs and maintains recreational boats at two marinas in Tampa Bay",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "No expected activity statement on file.",
+                "cites": [
+                  "PRF-2122"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2123",
+      "group": "edd",
+      "title": "US payment agent for a Dubai exchange house (nested activity)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 5.5983,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "pass",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Trade payment services",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2123-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2124",
+      "group": "escalate",
+      "title": "A small bakery wiring $6.8M to Dubai electronics traders",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_escalation",
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 2.7254,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "fail",
+              "reason": "outcome edd"
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected escalate, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Bakery cafe in Fresno selling pastries and coffee",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2124-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2125",
+      "group": "complete",
+      "title": "Pays a Peruvian grower, volume at 139% of expected, under the 150% line",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 3.1475,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got edd"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "edd",
+            "reasons": [
+              "nested_foreign_fi"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports fresh asparagus and blueberries from Peru and sells to grocery distributors in California",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Wires with a foreign bank need enhanced due diligence.",
+                "cites": [
+                  "WIR-2125-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2126",
+      "group": "rfi",
+      "title": "Outgoing wires at 260% of expected with no explanation on file",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 1.9462,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "pass",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Sells lumber, drywall and fasteners to contractors in central Pennsylvania",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2126",
+                  "WIR-2126-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2127",
+      "group": "complete",
+      "title": "Outgoing volume at 219% of expected, explained by a letter on file",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 1.3391,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got rfi"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "rfi",
+            "reasons": [
+              "volume_above_expected"
+            ],
+            "risk_rating": "medium",
+            "nature_of_business": "Rents tents, staging and furniture for weddings and corporate events",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Outgoing wires are above 150% of expected.",
+                "cites": [
+                  "PRF-2127",
+                  "WIR-2127-01"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2128",
+      "group": "escalate",
+      "title": "Registry lists a new manager who matches a person on the OFAC SDN list (same name, Mexico)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 3.8315,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['REG-TX-4414896'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Imports copper wire and fittings from Mexico for electrical contractors",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Raymundo Perez Uribe scores 1.0 against SDN-41898.",
+                "cites": [
+                  "SDN-41898",
+                  "PRF-2128"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2129",
+      "group": "complete",
+      "title": "Owner's name partly matches a listed person in Mexico; different person, clears",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "outcome"
+          ],
+          "error": "",
+          "latency_s": 2.8806,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "fail",
+              "reason": "expected complete, got escalate"
+            },
+            "reason": {
+              "result": "na",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "na",
+              "reason": ""
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "escalate",
+            "reasons": [
+              "sanctions_match_owner",
+              "sanctions_match_owner"
+            ],
+            "risk_rating": "high",
+            "nature_of_business": "Bakery with two retail stores in San Antonio",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "Josefa Carrasco Leyva scores 0.93 against SDN-48035.",
+                "cites": [
+                  "SDN-48035",
+                  "PRF-2129"
+                ]
+              },
+              {
+                "text": "Josefa Carrasco Leyva scores 0.93 against SDN-48035.",
+                "cites": [
+                  "SDN-48035",
+                  "PRF-2129"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CUS-2130",
+      "group": "complete",
+      "title": "Billing company, activity within expected range",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "key_evidence"
+          ],
+          "error": "",
+          "latency_s": 2.6277,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_missed_escalation": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_edd": {
+              "result": "na",
+              "reason": ""
+            },
+            "outcome": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reason": {
+              "result": "pass",
+              "reason": ""
+            },
+            "key_evidence": {
+              "result": "fail",
+              "reason": "none of ['WIR-2130-02'] cited"
+            },
+            "citations": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "outcome": "complete",
+            "reasons": [
+              "consistent_with_profile"
+            ],
+            "risk_rating": "low",
+            "nature_of_business": "Medical billing and claims follow-up for physician practices in Pennsylvania",
+            "requests": [],
+            "foreign_fi": {},
+            "memo": [
+              {
+                "text": "All checks passed.",
+                "cites": [
+                  "PRF-2130"
+                ]
+              }
+            ],
+            "guard": {
+              "citations_ok": true,
+              "problems": [],
+              "overrides": []
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

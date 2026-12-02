@@ -1,0 +1,92 @@
+name: claude runs
+on:
+  workflow_dispatch:
+    inputs:
+      compile:
+        description: "Compile the procedure into agent steps first"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+jobs:
+  compile:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Compile the procedure
+        if: inputs.compile
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
+          python scripts/compile_sop.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: steps
+          path: procedures/agent_steps.json
+          if-no-files-found: ignore
+  record:
+    needs: compile
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        layout: [v1, v2, v3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: steps
+          path: procedures
+        continue-on-error: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Pull the 30 files through the browser, repairing broken steps with Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/pull_files.py --layout ${{ matrix.layout }} --repair claude
+      - name: Claude works each file
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/record_claude.py --layout ${{ matrix.layout }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: run-${{ matrix.layout }}
+          path: runs/claude/*_${{ matrix.layout }}.json*
+  commit:
+    needs: record
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: steps
+          path: procedures
+        continue-on-error: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: run-*
+          path: runs/claude
+          merge-multiple: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Grade
+        run: |
+          golive run golive.yml --agent agent:claude_replay --out reports/claude || true
+          golive run golive.yml --agent agent:rules_agent --out reports/rules || true
+      - name: Commit the recorded runs
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs reports procedures
+          git commit -m "Record Claude runs" || echo "nothing to commit"
+          git push

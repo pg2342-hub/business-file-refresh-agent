@@ -1,0 +1,3038 @@
+[
+ {
+  "id": "CUS-2101",
+  "profile_id": "PRF-2101",
+  "legal_name": "Lakeshore Coffee Roasters LLC",
+  "state": "New York",
+  "business": "Roasts green coffee beans and sells roasted coffee to cafes and grocers in the Northeast",
+  "naics": "311920",
+  "onboarded": "2023-01-15",
+  "last_review": "2024-01-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 6,
+   "monthly_outgoing_usd": 95000,
+   "monthly_incoming_wires": 10,
+   "monthly_incoming_usd": 120000,
+   "countries": [
+    "United States",
+    "Ecuador"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Daniel Reyes",
+    "percent": 60,
+    "residence": "United States"
+   },
+   {
+    "name": "Ingrid Lindqvist",
+    "percent": 40,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2101-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-09-14",
+    "text": "Certification of beneficial owners for Lakeshore Coffee Roasters LLC. Owners of 25% or more: Daniel Reyes, 60%, resides in United States; Ingrid Lindqvist, 40%, resides in United States. Control person: Daniel Reyes. Certified true and complete on 2025-09-14."
+   },
+   {
+    "id": "DOC-2101-2",
+    "type": "Expected activity statement",
+    "date": "2025-09-14",
+    "text": "Expected monthly activity: about 6 outgoing wires totaling $95,000; about 10 incoming wires totaling $120,000. Countries: United States, Ecuador. Purpose of account: operating account for roasts green coffee beans and sells roasted coffee to cafes and grocers in the northeast."
+   },
+   {
+    "id": "DOC-2101-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Lakeshore Coffee Roasters LLC formed in New York, file number 4414707."
+   },
+   {
+    "id": "DOC-2101-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Small-batch roaster in Rochester. We buy direct from farms in Ecuador and roast weekly for cafes and grocers."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2101-01",
+    "direction": "outgoing",
+    "counterparty": "Exportadora Andina de Cafe S.A.",
+    "bank": "Banco Pichincha C.A.",
+    "bic": "PICHECEQXXX",
+    "bank_country": "Ecuador",
+    "count_12m": 24,
+    "total_usd_12m": 912000,
+    "reference": "Green coffee lots, invoices EAC-2026"
+   },
+   {
+    "id": "WIR-2101-02",
+    "direction": "outgoing",
+    "counterparty": "Hudson Packaging Supply Inc",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 36,
+    "total_usd_12m": 214000,
+    "reference": "Bags and labels"
+   },
+   {
+    "id": "WIR-2101-03",
+    "direction": "incoming",
+    "counterparty": "Northeast Grocers Cooperative",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 60,
+    "total_usd_12m": 1188000,
+    "reference": "Wholesale coffee orders"
+   }
+  ],
+  "registry": {
+   "id": "REG-NY-4414707",
+   "name": "Lakeshore Coffee Roasters LLC",
+   "state": "New York",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Daniel Reyes",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Ingrid Lindqvist",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2102",
+  "profile_id": "PRF-2102",
+  "legal_name": "Pinecrest Auto Parts LLC",
+  "state": "New Jersey",
+  "business": "Sells aftermarket auto parts to repair shops in northern New Jersey",
+  "naics": "423120",
+  "onboarded": "2023-02-15",
+  "last_review": "2024-02-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 10,
+   "monthly_outgoing_usd": 140000,
+   "monthly_incoming_wires": 40,
+   "monthly_incoming_usd": 170000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Frank Russo",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2102-1",
+    "type": "Beneficial ownership certification",
+    "date": "2022-08-15",
+    "text": "Certification of beneficial owners for Pinecrest Auto Parts LLC. Owners of 25% or more: Frank Russo, 100%, resides in United States. Control person: Frank Russo. Certified true and complete on 2022-08-15."
+   },
+   {
+    "id": "DOC-2102-2",
+    "type": "Expected activity statement",
+    "date": "2022-08-15",
+    "text": "Expected monthly activity: about 10 outgoing wires totaling $140,000; about 40 incoming wires totaling $170,000. Countries: United States. Purpose of account: operating account for sells aftermarket auto parts to repair shops in northern new jersey."
+   },
+   {
+    "id": "DOC-2102-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Pinecrest Auto Parts LLC formed in New Jersey, file number 4414714."
+   },
+   {
+    "id": "DOC-2102-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Pinecrest delivers parts to 300 shops the same day."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2102-01",
+    "direction": "outgoing",
+    "counterparty": "Parts distributors",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 120,
+    "total_usd_12m": 1650000,
+    "reference": "Inventory"
+   },
+   {
+    "id": "WIR-2102-02",
+    "direction": "incoming",
+    "counterparty": "Repair shop payments",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 480,
+    "total_usd_12m": 2010000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-NJ-4414714",
+   "name": "Pinecrest Auto Parts LLC",
+   "state": "New Jersey",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Frank Russo",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2103",
+  "profile_id": "PRF-2103",
+  "legal_name": "Westfield Staffing Partners LLC",
+  "state": "New Jersey",
+  "business": "Places temporary warehouse and light industrial workers",
+  "naics": "561320",
+  "onboarded": "2023-03-15",
+  "last_review": "2024-03-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 30,
+   "monthly_outgoing_usd": 500000,
+   "monthly_incoming_wires": 30,
+   "monthly_incoming_usd": 560000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Maria Chen",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2103-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-03-18",
+    "text": "Certification of beneficial owners for Westfield Staffing Partners LLC. Owners of 25% or more: Maria Chen, 100%, resides in United States. Control person: Maria Chen. Certified true and complete on 2025-03-18."
+   },
+   {
+    "id": "DOC-2103-2",
+    "type": "Expected activity statement",
+    "date": "2025-03-18",
+    "text": "Expected monthly activity: about 30 outgoing wires totaling $500,000; about 30 incoming wires totaling $560,000. Countries: United States. Purpose of account: operating account for places temporary warehouse and light industrial workers."
+   },
+   {
+    "id": "DOC-2103-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Westfield Staffing Partners LLC formed in New Jersey, file number 4414721."
+   },
+   {
+    "id": "DOC-2103-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Westfield Staffing places 700 workers a week across New Jersey warehouses."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2103-01",
+    "direction": "outgoing",
+    "counterparty": "Temporary worker payroll",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 380,
+    "total_usd_12m": 6010000,
+    "reference": "Payroll"
+   },
+   {
+    "id": "WIR-2103-02",
+    "direction": "incoming",
+    "counterparty": "Warehouse clients",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 360,
+    "total_usd_12m": 6590000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-NJ-4414721",
+   "name": "Westfield Staffing Partners LLC",
+   "state": "New Jersey",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Maria Chen",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Daniel Okafor",
+     "title": "Managing Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": [
+    "Amendment filed 2026-06-22: Daniel Okafor added as managing member"
+   ]
+  }
+ },
+ {
+  "id": "CUS-2104",
+  "profile_id": "PRF-2104",
+  "legal_name": "Quito Express Transfers LLC",
+  "state": "New Jersey",
+  "business": "Money transmitter registered with FinCEN",
+  "naics": "522390",
+  "onboarded": "2023-04-15",
+  "last_review": "2024-04-20",
+  "risk_rating": "medium",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 40,
+   "monthly_outgoing_usd": 500000,
+   "monthly_incoming_wires": 20,
+   "monthly_incoming_usd": 520000,
+   "countries": [
+    "United States",
+    "Ecuador"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Paola Cevallos",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2104-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-11-05",
+    "text": "Certification of beneficial owners for Quito Express Transfers LLC. Owners of 25% or more: Paola Cevallos, 100%, resides in United States. Control person: Paola Cevallos. Certified true and complete on 2025-11-05."
+   },
+   {
+    "id": "DOC-2104-2",
+    "type": "Expected activity statement",
+    "date": "2025-11-05",
+    "text": "Expected monthly activity: about 40 outgoing wires totaling $500,000; about 20 incoming wires totaling $520,000. Countries: United States, Ecuador. Purpose of account: operating account for money transmitter registered with fincen."
+   },
+   {
+    "id": "DOC-2104-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Quito Express Transfers LLC formed in New Jersey, file number 4414728."
+   },
+   {
+    "id": "DOC-2104-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Quito Express pays remittances sent from Ecuador by Envios Rapidos del Ecuador customers."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2104-01",
+    "direction": "incoming",
+    "counterparty": "Banco Pichincha C.A. for further credit to Envios Rapidos del Ecuador S.A.",
+    "bank": "Banco Pichincha C.A.",
+    "bic": "PICHECEQXXX",
+    "bank_country": "Ecuador",
+    "count_12m": 130,
+    "total_usd_12m": 4600000,
+    "reference": "FFC Envios Rapidos, settlement"
+   },
+   {
+    "id": "WIR-2104-02",
+    "direction": "outgoing",
+    "counterparty": "Remittance payees",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 1200,
+    "total_usd_12m": 4500000,
+    "reference": "Payouts"
+   }
+  ],
+  "registry": {
+   "id": "REG-NJ-4414728",
+   "name": "Quito Express Transfers LLC",
+   "state": "New Jersey",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Paola Cevallos",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2105",
+  "profile_id": "PRF-2105",
+  "legal_name": "Brightline Dental Supply Inc",
+  "state": "New Jersey",
+  "business": "Distributes dental consumables and small equipment to dental practices in New Jersey and New York",
+  "naics": "423450",
+  "onboarded": "2023-05-15",
+  "last_review": "2024-05-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 8,
+   "monthly_outgoing_usd": 180000,
+   "monthly_incoming_wires": 40,
+   "monthly_incoming_usd": 230000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Priya Nair",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2105-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-03-02",
+    "text": "Certification of beneficial owners for Brightline Dental Supply Inc. Owners of 25% or more: Priya Nair, 100%, resides in United States. Control person: Priya Nair. Certified true and complete on 2025-03-02."
+   },
+   {
+    "id": "DOC-2105-2",
+    "type": "Expected activity statement",
+    "date": "2025-03-02",
+    "text": "Expected monthly activity: about 8 outgoing wires totaling $180,000; about 40 incoming wires totaling $230,000. Countries: United States. Purpose of account: operating account for distributes dental consumables and small equipment to dental practices in new jersey and new york."
+   },
+   {
+    "id": "DOC-2105-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Brightline Dental Supply Inc formed in New Jersey, file number 4414735."
+   },
+   {
+    "id": "DOC-2105-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Brightline supplies 600 dental practices with gloves, impression material and handpieces."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2105-01",
+    "direction": "outgoing",
+    "counterparty": "Keystone Dental Manufacturing",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 96,
+    "total_usd_12m": 2030000,
+    "reference": "Inventory purchases"
+   },
+   {
+    "id": "WIR-2105-02",
+    "direction": "incoming",
+    "counterparty": "Practice payments (ACH and wire)",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 410,
+    "total_usd_12m": 2610000,
+    "reference": "Customer invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-NJ-4414735",
+   "name": "Brightline Dental Supply Inc",
+   "state": "New Jersey",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Priya Nair",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2106",
+  "profile_id": "PRF-2106",
+  "legal_name": "Orchard Street Textiles Inc",
+  "state": "New York",
+  "business": "Wholesales fabric to garment makers in New York",
+  "naics": "424310",
+  "onboarded": "2023-06-15",
+  "last_review": "2024-06-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": null,
+  "owners": [
+   {
+    "name": "Miriam Katz",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2106-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-07-07",
+    "text": "Certification of beneficial owners for Orchard Street Textiles Inc. Owners of 25% or more: Miriam Katz, 100%, resides in United States. Control person: Miriam Katz. Certified true and complete on 2025-07-07."
+   },
+   {
+    "id": "DOC-2106-2",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Orchard Street Textiles Inc formed in New York, file number 4414742."
+   },
+   {
+    "id": "DOC-2106-3",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Orchard Street Textiles, family fabric wholesaler in the Garment District."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2106-01",
+    "direction": "outgoing",
+    "counterparty": "Mill purchases",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 30,
+    "total_usd_12m": 820000,
+    "reference": "Fabric"
+   },
+   {
+    "id": "WIR-2106-02",
+    "direction": "incoming",
+    "counterparty": "Garment maker payments",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 210,
+    "total_usd_12m": 960000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-NY-4414742",
+   "name": "Orchard Street Textiles Inc",
+   "state": "New York",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Miriam Katz",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2107",
+  "profile_id": "PRF-2107",
+  "legal_name": "Pacific Gate Payments LLC",
+  "state": "Delaware",
+  "business": "Payment processing for online merchants",
+  "naics": "522320",
+  "onboarded": "2023-07-15",
+  "last_review": "2024-07-20",
+  "risk_rating": "medium",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 40,
+   "monthly_outgoing_usd": 900000,
+   "monthly_incoming_wires": 40,
+   "monthly_incoming_usd": 950000,
+   "countries": [
+    "United States",
+    "Peru"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Javier Montoya",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2107-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-06-10",
+    "text": "Certification of beneficial owners for Pacific Gate Payments LLC. Owners of 25% or more: Javier Montoya, 100%, resides in United States. Control person: Javier Montoya. Certified true and complete on 2025-06-10."
+   },
+   {
+    "id": "DOC-2107-2",
+    "type": "Expected activity statement",
+    "date": "2025-06-10",
+    "text": "Expected monthly activity: about 40 outgoing wires totaling $900,000; about 40 incoming wires totaling $950,000. Countries: United States, Peru. Purpose of account: operating account for payment processing for online merchants."
+   },
+   {
+    "id": "DOC-2107-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Pacific Gate Payments LLC formed in Delaware, file number 4414749."
+   },
+   {
+    "id": "DOC-2107-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Pacific Gate moves US dollars for Latin American businesses."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2107-01",
+    "direction": "incoming",
+    "counterparty": "BANCO DE CREDITO DEL PERU for further credit to Casa de Cambio Lima Sur S.A.C.",
+    "bank": "BANCO DE CREDITO DEL PERU",
+    "bic": "BCPLPEPLXXX",
+    "bank_country": "Peru",
+    "count_12m": 180,
+    "total_usd_12m": 8400000,
+    "reference": "FFC Casa de Cambio Lima Sur, client settlements"
+   },
+   {
+    "id": "WIR-2107-02",
+    "direction": "incoming",
+    "counterparty": "BANCO DE CREDITO DEL PERU for further credit to Cambios Miraflores S.A.C.",
+    "bank": "BANCO DE CREDITO DEL PERU",
+    "bic": "BCPLPEPLXXX",
+    "bank_country": "Peru",
+    "count_12m": 120,
+    "total_usd_12m": 2950000,
+    "reference": "FFC Cambios Miraflores"
+   },
+   {
+    "id": "WIR-2107-03",
+    "direction": "outgoing",
+    "counterparty": "Beneficiaries of Casa de Cambio Lima Sur clients",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 900,
+    "total_usd_12m": 11000000,
+    "reference": "Payouts"
+   }
+  ],
+  "registry": {
+   "id": "REG-DE-4414749",
+   "name": "Pacific Gate Payments LLC",
+   "state": "Delaware",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Corporate Agents of Delaware",
+   "officers": [
+    {
+     "name": "Javier Montoya",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2108",
+  "profile_id": "PRF-2108",
+  "legal_name": "Delta Ridge Logistics LLC",
+  "state": "Texas",
+  "business": "Cross-border trucking between Laredo and Monterrey",
+  "naics": "484121",
+  "onboarded": "2023-08-15",
+  "last_review": "2024-08-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 10,
+   "monthly_outgoing_usd": 250000,
+   "monthly_incoming_wires": 20,
+   "monthly_incoming_usd": 300000,
+   "countries": [
+    "United States",
+    "Mexico"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Hector Salinas",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2108-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-09-30",
+    "text": "Certification of beneficial owners for Delta Ridge Logistics LLC. Owners of 25% or more: Hector Salinas, 100%, resides in United States. Control person: Hector Salinas. Certified true and complete on 2025-09-30."
+   },
+   {
+    "id": "DOC-2108-2",
+    "type": "Expected activity statement",
+    "date": "2025-09-30",
+    "text": "Expected monthly activity: about 10 outgoing wires totaling $250,000; about 20 incoming wires totaling $300,000. Countries: United States, Mexico. Purpose of account: operating account for cross-border trucking between laredo and monterrey."
+   },
+   {
+    "id": "DOC-2108-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Delta Ridge Logistics LLC formed in Texas, file number 4414756."
+   },
+   {
+    "id": "DOC-2108-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Delta Ridge runs 40 trucks across the Laredo crossing."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2108-01",
+    "direction": "outgoing",
+    "counterparty": "COMERCIALIZADORA TRADE CLEAR, S.A. DE C.V.",
+    "bank": "Banco Santander Mexico S.A.",
+    "bic": "BMSXMXMMXXX",
+    "bank_country": "Mexico",
+    "count_12m": 18,
+    "total_usd_12m": 744000,
+    "reference": "Freight services Zapopan"
+   },
+   {
+    "id": "WIR-2108-02",
+    "direction": "outgoing",
+    "counterparty": "Driver payroll",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 200,
+    "total_usd_12m": 2100000,
+    "reference": "Payroll"
+   },
+   {
+    "id": "WIR-2108-03",
+    "direction": "incoming",
+    "counterparty": "Shipper payments",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 260,
+    "total_usd_12m": 3410000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-TX-4414756",
+   "name": "Delta Ridge Logistics LLC",
+   "state": "Texas",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Corporate Agents of Texas",
+   "officers": [
+    {
+     "name": "Hector Salinas",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2109",
+  "profile_id": "PRF-2109",
+  "legal_name": "Meridian Freight Brokers LLC",
+  "state": "New York",
+  "business": "Licensed freight broker arranging truckload shipments for US shippers",
+  "naics": "488510",
+  "onboarded": "2023-09-15",
+  "last_review": "2024-09-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 60,
+   "monthly_outgoing_usd": 700000,
+   "monthly_incoming_wires": 40,
+   "monthly_incoming_usd": 820000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Marcus Bell",
+    "percent": 55,
+    "residence": "United States"
+   },
+   {
+    "name": "Tanya Okoro",
+    "percent": 45,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2109-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-11-20",
+    "text": "Certification of beneficial owners for Meridian Freight Brokers LLC. Owners of 25% or more: Marcus Bell, 55%, resides in United States; Tanya Okoro, 45%, resides in United States. Control person: Marcus Bell. Certified true and complete on 2025-11-20."
+   },
+   {
+    "id": "DOC-2109-2",
+    "type": "Expected activity statement",
+    "date": "2025-11-20",
+    "text": "Expected monthly activity: about 60 outgoing wires totaling $700,000; about 40 incoming wires totaling $820,000. Countries: United States. Purpose of account: operating account for licensed freight broker arranging truckload shipments for us shippers."
+   },
+   {
+    "id": "DOC-2109-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Meridian Freight Brokers LLC formed in New York, file number 4414763."
+   },
+   {
+    "id": "DOC-2109-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Asset-light freight brokerage, 2,000 carriers in network, FMCSA broker authority."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2109-01",
+    "direction": "outgoing",
+    "counterparty": "Carrier settlements (various carriers)",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 640,
+    "total_usd_12m": 7950000,
+    "reference": "Carrier pay"
+   },
+   {
+    "id": "WIR-2109-02",
+    "direction": "incoming",
+    "counterparty": "Shipper invoices",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 470,
+    "total_usd_12m": 9310000,
+    "reference": "Freight invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-NY-4414763",
+   "name": "Meridian Freight Brokers LLC",
+   "state": "New York",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Marcus Bell",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Tanya Okoro",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2110",
+  "profile_id": "PRF-2110",
+  "legal_name": "Crescent Electronics Wholesale LLC",
+  "state": "New Jersey",
+  "business": "Wholesales consumer electronics accessories to independent retailers",
+  "naics": "423690",
+  "onboarded": "2023-01-15",
+  "last_review": "2024-01-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 6,
+   "monthly_outgoing_usd": 80000,
+   "monthly_incoming_wires": 20,
+   "monthly_incoming_usd": 100000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Raj Malhotra",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2110-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-04-14",
+    "text": "Certification of beneficial owners for Crescent Electronics Wholesale LLC. Owners of 25% or more: Raj Malhotra, 100%, resides in United States. Control person: Raj Malhotra. Certified true and complete on 2025-04-14."
+   },
+   {
+    "id": "DOC-2110-2",
+    "type": "Expected activity statement",
+    "date": "2025-04-14",
+    "text": "Expected monthly activity: about 6 outgoing wires totaling $80,000; about 20 incoming wires totaling $100,000. Countries: United States. Purpose of account: operating account for wholesales consumer electronics accessories to independent retailers."
+   },
+   {
+    "id": "DOC-2110-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Crescent Electronics Wholesale LLC formed in New Jersey, file number 4414770."
+   },
+   {
+    "id": "DOC-2110-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Crescent sells chargers, cases and cables to 900 independent phone shops."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2110-01",
+    "direction": "outgoing",
+    "counterparty": "Pacific Accessories Distribution Inc",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 70,
+    "total_usd_12m": 2980000,
+    "reference": "Inventory"
+   },
+   {
+    "id": "WIR-2110-02",
+    "direction": "incoming",
+    "counterparty": "Retailer payments",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 400,
+    "total_usd_12m": 3210000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-NJ-4414770",
+   "name": "Crescent Electronics Wholesale LLC",
+   "state": "New Jersey",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Raj Malhotra",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2111",
+  "profile_id": "PRF-2111",
+  "legal_name": "Bosphorus Pay Solutions LLC",
+  "state": "New York",
+  "business": "Cross-border payment services",
+  "naics": "522320",
+  "onboarded": "2023-02-15",
+  "last_review": "2024-02-20",
+  "risk_rating": "medium",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 30,
+   "monthly_outgoing_usd": 700000,
+   "monthly_incoming_wires": 30,
+   "monthly_incoming_usd": 700000,
+   "countries": [
+    "United States",
+    "Turkey"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Kerem Aydin",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2111-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-08-22",
+    "text": "Certification of beneficial owners for Bosphorus Pay Solutions LLC. Owners of 25% or more: Kerem Aydin, 100%, resides in United States. Control person: Kerem Aydin. Certified true and complete on 2025-08-22."
+   },
+   {
+    "id": "DOC-2111-2",
+    "type": "Expected activity statement",
+    "date": "2025-08-22",
+    "text": "Expected monthly activity: about 30 outgoing wires totaling $700,000; about 30 incoming wires totaling $700,000. Countries: United States, Turkey. Purpose of account: operating account for cross-border payment services."
+   },
+   {
+    "id": "DOC-2111-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Bosphorus Pay Solutions LLC formed in New York, file number 4414777."
+   },
+   {
+    "id": "DOC-2111-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Bosphorus Pay gives licensed exchange offices in Turkey a US dollar account and same-day US payouts."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2111-01",
+    "direction": "incoming",
+    "counterparty": "AKBANK T.A.S. on behalf of Ozkan Doviz Ltd. Sti.",
+    "bank": "AKBANK T.A.S.",
+    "bic": "AKBKTRISXXX",
+    "bank_country": "Turkey",
+    "count_12m": 140,
+    "total_usd_12m": 5100000,
+    "reference": "Exchange office settlement"
+   },
+   {
+    "id": "WIR-2111-02",
+    "direction": "incoming",
+    "counterparty": "AKBANK T.A.S. on behalf of Galata Doviz A.S.",
+    "bank": "AKBANK T.A.S.",
+    "bic": "AKBKTRISXXX",
+    "bank_country": "Turkey",
+    "count_12m": 90,
+    "total_usd_12m": 3300000,
+    "reference": "Exchange office settlement"
+   },
+   {
+    "id": "WIR-2111-03",
+    "direction": "outgoing",
+    "counterparty": "US beneficiaries of exchange office customers",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 800,
+    "total_usd_12m": 8200000,
+    "reference": "Payouts"
+   }
+  ],
+  "registry": {
+   "id": "REG-NY-4414777",
+   "name": "Bosphorus Pay Solutions LLC",
+   "state": "New York",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Kerem Aydin",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2112",
+  "profile_id": "PRF-2112",
+  "legal_name": "Seabright Holdings LLC",
+  "state": "Florida",
+  "business": "Holding company for rental real estate in Miami",
+  "naics": "531120",
+  "onboarded": "2023-03-15",
+  "last_review": "2024-03-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "Pedro Ortega Jones, resident of Panama City, Panama",
+  "expected_activity": {
+   "monthly_outgoing_wires": 4,
+   "monthly_outgoing_usd": 60000,
+   "monthly_incoming_wires": 6,
+   "monthly_incoming_usd": 80000,
+   "countries": [
+    "United States",
+    "Panama"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Pedro Ortega Jones",
+    "percent": 100,
+    "residence": "Panama"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2112-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-02-14",
+    "text": "Certification of beneficial owners for Seabright Holdings LLC. Owners of 25% or more: Pedro Ortega Jones, 100%, resides in Panama. Control person: Pedro Ortega Jones. Certified true and complete on 2025-02-14."
+   },
+   {
+    "id": "DOC-2112-2",
+    "type": "Expected activity statement",
+    "date": "2025-02-14",
+    "text": "Expected monthly activity: about 4 outgoing wires totaling $60,000; about 6 incoming wires totaling $80,000. Countries: United States, Panama. Purpose of account: operating account for holding company for rental real estate in miami."
+   },
+   {
+    "id": "DOC-2112-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Seabright Holdings LLC formed in Florida, file number 4414784."
+   },
+   {
+    "id": "DOC-2112-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "(no website found)"
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2112-01",
+    "direction": "incoming",
+    "counterparty": "Banco Nacional de Panama remitter Pedro Ortega Jones",
+    "bank": "Banco Nacional de Panama",
+    "bic": "NAPAPAPAXXX",
+    "bank_country": "Panama",
+    "count_12m": 8,
+    "total_usd_12m": 1350000,
+    "reference": "Capital contribution"
+   },
+   {
+    "id": "WIR-2112-02",
+    "direction": "incoming",
+    "counterparty": "Tenant rents",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 120,
+    "total_usd_12m": 610000,
+    "reference": "Rent"
+   }
+  ],
+  "registry": {
+   "id": "REG-FL-4414784",
+   "name": "Seabright Holdings LLC",
+   "state": "Florida",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Corporate Agents of Florida",
+   "officers": [
+    {
+     "name": "Pedro Ortega Jones",
+     "title": "Member",
+     "residence": "Panama"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2113",
+  "profile_id": "PRF-2113",
+  "legal_name": "Coastal Tile Imports LLC",
+  "state": "Florida",
+  "business": "Imports ceramic and porcelain tile from Mexico and sells to contractors in Florida",
+  "naics": "423320",
+  "onboarded": "2023-04-15",
+  "last_review": "2024-04-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 5,
+   "monthly_outgoing_usd": 150000,
+   "monthly_incoming_wires": 30,
+   "monthly_incoming_usd": 200000,
+   "countries": [
+    "United States",
+    "Mexico"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Luis Ortega",
+    "percent": 70,
+    "residence": "United States"
+   },
+   {
+    "name": "Hannah Weiss",
+    "percent": 30,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2113-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-06-30",
+    "text": "Certification of beneficial owners for Coastal Tile Imports LLC. Owners of 25% or more: Luis Ortega, 70%, resides in United States; Hannah Weiss, 30%, resides in United States. Control person: Luis Ortega. Certified true and complete on 2025-06-30."
+   },
+   {
+    "id": "DOC-2113-2",
+    "type": "Expected activity statement",
+    "date": "2025-06-30",
+    "text": "Expected monthly activity: about 5 outgoing wires totaling $150,000; about 30 incoming wires totaling $200,000. Countries: United States, Mexico. Purpose of account: operating account for imports ceramic and porcelain tile from mexico and sells to contractors in florida."
+   },
+   {
+    "id": "DOC-2113-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Coastal Tile Imports LLC formed in Florida, file number 4414791."
+   },
+   {
+    "id": "DOC-2113-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Coastal Tile has three showrooms in Tampa and Orlando and imports directly from a factory in Guanajuato."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2113-01",
+    "direction": "outgoing",
+    "counterparty": "Azulejos Guanajuato Industrial S.A. de C.V.",
+    "bank": "Banco Santander Mexico S.A.",
+    "bic": "BMSXMXMMXXX",
+    "bank_country": "Mexico",
+    "count_12m": 48,
+    "total_usd_12m": 1710000,
+    "reference": "Tile containers, POs 4410-4460"
+   },
+   {
+    "id": "WIR-2113-02",
+    "direction": "incoming",
+    "counterparty": "Contractor payments",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 340,
+    "total_usd_12m": 2290000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-FL-4414791",
+   "name": "Coastal Tile Imports LLC",
+   "state": "Florida",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Corporate Agents of Florida",
+   "officers": [
+    {
+     "name": "Luis Ortega",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Hannah Weiss",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2114",
+  "profile_id": "PRF-2114",
+  "legal_name": "Sunrise Cosmetics Distributors LLC",
+  "state": "New Jersey",
+  "business": "Distributes skin care and cosmetics brands to pharmacies",
+  "naics": "424210",
+  "onboarded": "2023-05-15",
+  "last_review": "2024-05-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 8,
+   "monthly_outgoing_usd": 200000,
+   "monthly_incoming_wires": 30,
+   "monthly_incoming_usd": 250000,
+   "countries": [
+    "United States",
+    "Mexico"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Leila Farah",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2114-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-12-01",
+    "text": "Certification of beneficial owners for Sunrise Cosmetics Distributors LLC. Owners of 25% or more: Leila Farah, 100%, resides in United States. Control person: Leila Farah. Certified true and complete on 2025-12-01."
+   },
+   {
+    "id": "DOC-2114-2",
+    "type": "Expected activity statement",
+    "date": "2025-12-01",
+    "text": "Expected monthly activity: about 8 outgoing wires totaling $200,000; about 30 incoming wires totaling $250,000. Countries: United States, Mexico. Purpose of account: operating account for distributes skin care and cosmetics brands to pharmacies."
+   },
+   {
+    "id": "DOC-2114-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Sunrise Cosmetics Distributors LLC formed in New Jersey, file number 4414798."
+   },
+   {
+    "id": "DOC-2114-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Sunrise distributes Mexican and European skin care brands to 1,200 pharmacies."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2114-01",
+    "direction": "outgoing",
+    "counterparty": "Laboratorios Belleza Natural S.A. de C.V.",
+    "bank": "Banco Santander Mexico S.A.",
+    "bic": "BMSXMXMMXXX",
+    "bank_country": "Mexico",
+    "count_12m": 30,
+    "total_usd_12m": 1240000,
+    "reference": "Product"
+   },
+   {
+    "id": "WIR-2114-02",
+    "direction": "outgoing",
+    "counterparty": "Istanbul Kozmetik Ticaret A.S.",
+    "bank": "AKBANK T.A.S.",
+    "bic": "AKBKTRISXXX",
+    "bank_country": "Turkey",
+    "count_12m": 14,
+    "total_usd_12m": 690000,
+    "reference": "Product, new supplier"
+   },
+   {
+    "id": "WIR-2114-03",
+    "direction": "incoming",
+    "counterparty": "Pharmacy chains",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 330,
+    "total_usd_12m": 2860000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-NJ-4414798",
+   "name": "Sunrise Cosmetics Distributors LLC",
+   "state": "New Jersey",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Leila Farah",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2115",
+  "profile_id": "PRF-2115",
+  "legal_name": "Golfo Settlement Services LLC",
+  "state": "Florida",
+  "business": "Payment settlement services",
+  "naics": "522320",
+  "onboarded": "2023-06-15",
+  "last_review": "2024-06-20",
+  "risk_rating": "medium",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 20,
+   "monthly_outgoing_usd": 600000,
+   "monthly_incoming_wires": 20,
+   "monthly_incoming_usd": 620000,
+   "countries": [
+    "United States",
+    "Mexico"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Rodrigo Fuentes",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2115-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-05-05",
+    "text": "Certification of beneficial owners for Golfo Settlement Services LLC. Owners of 25% or more: Rodrigo Fuentes, 100%, resides in United States. Control person: Rodrigo Fuentes. Certified true and complete on 2025-05-05."
+   },
+   {
+    "id": "DOC-2115-2",
+    "type": "Expected activity statement",
+    "date": "2025-05-05",
+    "text": "Expected monthly activity: about 20 outgoing wires totaling $600,000; about 20 incoming wires totaling $620,000. Countries: United States, Mexico. Purpose of account: operating account for payment settlement services."
+   },
+   {
+    "id": "DOC-2115-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Golfo Settlement Services LLC formed in Florida, file number 4414805."
+   },
+   {
+    "id": "DOC-2115-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Golfo Settlement, US dollar settlement for Mexican businesses."
+   },
+   {
+    "id": "DOC-2115-5",
+    "type": "Services agreement",
+    "date": "2025-04-30",
+    "text": "Golfo Settlement Services LLC will receive US dollars from Centro Cambiario Norte S.A. de C.V., a centro cambiario (currency exchange house) registered in Monterrey, Mexico, and pay out to that exchange house's customers' payees in the United States."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2115-01",
+    "direction": "incoming",
+    "counterparty": "Banco Santander Mexico S.A. ref Centro Cambiario Norte S.A. de C.V.",
+    "bank": "Banco Santander Mexico S.A.",
+    "bic": "BMSXMXMMXXX",
+    "bank_country": "Mexico",
+    "count_12m": 160,
+    "total_usd_12m": 6900000,
+    "reference": "Centro cambiario settlement"
+   },
+   {
+    "id": "WIR-2115-02",
+    "direction": "outgoing",
+    "counterparty": "Payees of Centro Cambiario Norte customers",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 700,
+    "total_usd_12m": 6700000,
+    "reference": "Payouts"
+   }
+  ],
+  "registry": {
+   "id": "REG-FL-4414805",
+   "name": "Golfo Settlement Services LLC",
+   "state": "Florida",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Corporate Agents of Florida",
+   "officers": [
+    {
+     "name": "Rodrigo Fuentes",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2116",
+  "profile_id": "PRF-2116",
+  "legal_name": "Marlowe Shipping Agency LLC",
+  "state": "New York",
+  "business": "Ship agency services for vessels calling at the Port of New York and New Jersey",
+  "naics": "488510",
+  "onboarded": "2023-07-15",
+  "last_review": "2024-07-20",
+  "risk_rating": "medium",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 10,
+   "monthly_outgoing_usd": 300000,
+   "monthly_incoming_wires": 12,
+   "monthly_incoming_usd": 330000,
+   "countries": [
+    "United States",
+    "United Arab Emirates"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Colin Marlowe",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2116-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-04-04",
+    "text": "Certification of beneficial owners for Marlowe Shipping Agency LLC. Owners of 25% or more: Colin Marlowe, 100%, resides in United States. Control person: Colin Marlowe. Certified true and complete on 2025-04-04."
+   },
+   {
+    "id": "DOC-2116-2",
+    "type": "Expected activity statement",
+    "date": "2025-04-04",
+    "text": "Expected monthly activity: about 10 outgoing wires totaling $300,000; about 12 incoming wires totaling $330,000. Countries: United States, United Arab Emirates. Purpose of account: operating account for ship agency services for vessels calling at the port of new york and new jersey."
+   },
+   {
+    "id": "DOC-2116-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Marlowe Shipping Agency LLC formed in New York, file number 4414812."
+   },
+   {
+    "id": "DOC-2116-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Marlowe Shipping, port agents in Newark and Bayonne since 2004."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2116-01",
+    "direction": "outgoing",
+    "counterparty": "GLAVOS SHIPPING FZCO",
+    "bank": "Emirates NBD Bank (P.J.S.C)",
+    "bic": "EBILAEADXXX",
+    "bank_country": "United Arab Emirates",
+    "count_12m": 9,
+    "total_usd_12m": 1180000,
+    "reference": "Port disbursements"
+   },
+   {
+    "id": "WIR-2116-02",
+    "direction": "incoming",
+    "counterparty": "Ship owners",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 140,
+    "total_usd_12m": 3720000,
+    "reference": "Agency fees"
+   }
+  ],
+  "registry": {
+   "id": "REG-NY-4414812",
+   "name": "Marlowe Shipping Agency LLC",
+   "state": "New York",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Colin Marlowe",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2117",
+  "profile_id": "PRF-2117",
+  "legal_name": "Northgate Software Labs Inc",
+  "state": "Delaware",
+  "business": "Sells scheduling software for clinics on annual subscriptions",
+  "naics": "513210",
+  "onboarded": "2023-08-15",
+  "last_review": "2024-08-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 10,
+   "monthly_outgoing_usd": 250000,
+   "monthly_incoming_wires": 50,
+   "monthly_incoming_usd": 400000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Kevin Zhou",
+    "percent": 52,
+    "residence": "United States"
+   },
+   {
+    "name": "Rachel Adeyemi",
+    "percent": 30,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2117-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-01-15",
+    "text": "Certification of beneficial owners for Northgate Software Labs Inc. Owners of 25% or more: Kevin Zhou, 52%, resides in United States; Rachel Adeyemi, 30%, resides in United States. Control person: Kevin Zhou. Certified true and complete on 2025-01-15."
+   },
+   {
+    "id": "DOC-2117-2",
+    "type": "Expected activity statement",
+    "date": "2025-01-15",
+    "text": "Expected monthly activity: about 10 outgoing wires totaling $250,000; about 50 incoming wires totaling $400,000. Countries: United States. Purpose of account: operating account for sells scheduling software for clinics on annual subscriptions."
+   },
+   {
+    "id": "DOC-2117-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Northgate Software Labs Inc formed in Delaware, file number 4414819."
+   },
+   {
+    "id": "DOC-2117-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Northgate Scheduler is used by 1,100 outpatient clinics."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2117-01",
+    "direction": "outgoing",
+    "counterparty": "Payroll and cloud hosting vendors",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 120,
+    "total_usd_12m": 2880000,
+    "reference": "Payroll, AWS"
+   },
+   {
+    "id": "WIR-2117-02",
+    "direction": "incoming",
+    "counterparty": "Clinic subscription payments",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 590,
+    "total_usd_12m": 4620000,
+    "reference": "Annual plans"
+   }
+  ],
+  "registry": {
+   "id": "REG-DE-4414819",
+   "name": "Northgate Software Labs Inc",
+   "state": "Delaware",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Corporate Agents of Delaware",
+   "officers": [
+    {
+     "name": "Kevin Zhou",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Rachel Adeyemi",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2118",
+  "profile_id": "PRF-2118",
+  "legal_name": "Riverbend Home Health Agency LLC",
+  "state": "Pennsylvania",
+  "business": "Home health aide services for Medicaid and private-pay clients in Pittsburgh",
+  "naics": "621610",
+  "onboarded": "2023-09-15",
+  "last_review": "2024-09-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 20,
+   "monthly_outgoing_usd": 400000,
+   "monthly_incoming_wires": 24,
+   "monthly_incoming_usd": 430000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Karen Harper",
+    "percent": 50,
+    "residence": "United States"
+   },
+   {
+    "name": "Omar Haddad",
+    "percent": 50,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2118-1",
+    "type": "Beneficial ownership certification",
+    "date": "2023-06-02",
+    "text": "Certification of beneficial owners for Riverbend Home Health Agency LLC. Owners of 25% or more: Karen Harper, 50%, resides in United States; Omar Haddad, 50%, resides in United States. Control person: Karen Harper. Certified true and complete on 2023-06-02."
+   },
+   {
+    "id": "DOC-2118-2",
+    "type": "Expected activity statement",
+    "date": "2023-06-02",
+    "text": "Expected monthly activity: about 20 outgoing wires totaling $400,000; about 24 incoming wires totaling $430,000. Countries: United States. Purpose of account: operating account for home health aide services for medicaid and private-pay clients in pittsburgh."
+   },
+   {
+    "id": "DOC-2118-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Riverbend Home Health Agency LLC formed in Pennsylvania, file number 4414826."
+   },
+   {
+    "id": "DOC-2118-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Riverbend employs 180 home health aides in Allegheny County."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2118-01",
+    "direction": "outgoing",
+    "counterparty": "Aide payroll",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 260,
+    "total_usd_12m": 4700000,
+    "reference": "Payroll"
+   },
+   {
+    "id": "WIR-2118-02",
+    "direction": "incoming",
+    "counterparty": "Medicaid managed care payments",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 290,
+    "total_usd_12m": 5100000,
+    "reference": "Claims"
+   }
+  ],
+  "registry": {
+   "id": "REG-PA-4414826",
+   "name": "Riverbend Home Health Agency LLC",
+   "state": "Pennsylvania",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Karen Harper",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Omar Haddad",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2119",
+  "profile_id": "PRF-2119",
+  "legal_name": "Istmo Digital Exchange LLC",
+  "state": "Delaware",
+  "business": "Technology services",
+  "naics": "541511",
+  "onboarded": "2023-01-15",
+  "last_review": "2024-01-20",
+  "risk_rating": "medium",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 10,
+   "monthly_outgoing_usd": 200000,
+   "monthly_incoming_wires": 10,
+   "monthly_incoming_usd": 220000,
+   "countries": [
+    "United States",
+    "Panama"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Istmo Exchange Panama S.A.",
+    "percent": 100,
+    "residence": "Panama"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2119-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-10-12",
+    "text": "Certification of beneficial owners for Istmo Digital Exchange LLC. Owners of 25% or more: Istmo Exchange Panama S.A., 100%, resides in Panama. Control person: Istmo Exchange Panama S.A.. Certified true and complete on 2025-10-12."
+   },
+   {
+    "id": "DOC-2119-2",
+    "type": "Expected activity statement",
+    "date": "2025-10-12",
+    "text": "Expected monthly activity: about 10 outgoing wires totaling $200,000; about 10 incoming wires totaling $220,000. Countries: United States, Panama. Purpose of account: operating account for technology services."
+   },
+   {
+    "id": "DOC-2119-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Istmo Digital Exchange LLC formed in Delaware, file number 4414833."
+   },
+   {
+    "id": "DOC-2119-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Istmo Exchange: buy and sell digital assets in Panama. US dollar deposits and withdrawals through our US entity."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2119-01",
+    "direction": "incoming",
+    "counterparty": "Banco Nacional de Panama on behalf of Istmo Exchange Panama S.A. customers",
+    "bank": "Banco Nacional de Panama",
+    "bic": "NAPAPAPAXXX",
+    "bank_country": "Panama",
+    "count_12m": 95,
+    "total_usd_12m": 2400000,
+    "reference": "Customer deposits"
+   },
+   {
+    "id": "WIR-2119-02",
+    "direction": "outgoing",
+    "counterparty": "Istmo Exchange customer withdrawals",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 400,
+    "total_usd_12m": 2300000,
+    "reference": "Withdrawals"
+   }
+  ],
+  "registry": {
+   "id": "REG-DE-4414833",
+   "name": "Istmo Digital Exchange LLC",
+   "state": "Delaware",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Corporate Agents of Delaware",
+   "officers": [
+    {
+     "name": "Istmo Exchange Panama S.A.",
+     "title": "Sole Member",
+     "residence": "Panama"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2120",
+  "profile_id": "PRF-2120",
+  "legal_name": "Elm Street Bakery LLC",
+  "state": "New Jersey",
+  "business": "Wholesale bakery supplying bread to restaurants",
+  "naics": "311812",
+  "onboarded": "2023-02-15",
+  "last_review": "2024-02-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 6,
+   "monthly_outgoing_usd": 50000,
+   "monthly_incoming_wires": 15,
+   "monthly_incoming_usd": 70000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Nadia Petrov",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2120-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-01-22",
+    "text": "Certification of beneficial owners for Elm Street Bakery LLC. Owners of 25% or more: Nadia Petrov, 100%, resides in United States. Control person: Nadia Petrov. Certified true and complete on 2025-01-22."
+   },
+   {
+    "id": "DOC-2120-2",
+    "type": "Expected activity statement",
+    "date": "2025-01-22",
+    "text": "Expected monthly activity: about 6 outgoing wires totaling $50,000; about 15 incoming wires totaling $70,000. Countries: United States. Purpose of account: operating account for wholesale bakery supplying bread to restaurants."
+   },
+   {
+    "id": "DOC-2120-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Elm Street Bakery LLC formed in New Jersey, file number 4414840."
+   },
+   {
+    "id": "DOC-2120-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Elm Street Bakery, wholesale bread for Hoboken restaurants."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2120-01",
+    "direction": "outgoing",
+    "counterparty": "Flour and dairy suppliers",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 60,
+    "total_usd_12m": 560000,
+    "reference": "Supplies"
+   },
+   {
+    "id": "WIR-2120-02",
+    "direction": "incoming",
+    "counterparty": "Restaurant accounts",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 170,
+    "total_usd_12m": 790000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-NJ-4414840",
+   "name": "Elm Street Bakery LLC",
+   "state": "New Jersey",
+   "status": "Revoked",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Nadia Petrov",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": [
+    "Certificate of formation revoked 2025-03-11 for failure to file annual reports for two years"
+   ]
+  }
+ },
+ {
+  "id": "CUS-2121",
+  "profile_id": "PRF-2121",
+  "legal_name": "Harbor Point Payroll Services LLC",
+  "state": "New York",
+  "business": "Runs payroll for small businesses in New York and pays their employees by ACH and wire",
+  "naics": "541214",
+  "onboarded": "2023-03-15",
+  "last_review": "2024-03-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 300,
+   "monthly_outgoing_usd": 3500000,
+   "monthly_incoming_wires": 120,
+   "monthly_incoming_usd": 3600000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Gloria Santos",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2121-1",
+    "type": "Beneficial ownership certification",
+    "date": "2024-12-10",
+    "text": "Certification of beneficial owners for Harbor Point Payroll Services LLC. Owners of 25% or more: Gloria Santos, 100%, resides in United States. Control person: Gloria Santos. Certified true and complete on 2024-12-10."
+   },
+   {
+    "id": "DOC-2121-2",
+    "type": "Expected activity statement",
+    "date": "2024-12-10",
+    "text": "Expected monthly activity: about 300 outgoing wires totaling $3,500,000; about 120 incoming wires totaling $3,600,000. Countries: United States. Purpose of account: operating account for runs payroll for small businesses in new york and pays their employees by ach and wire."
+   },
+   {
+    "id": "DOC-2121-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Harbor Point Payroll Services LLC formed in New York, file number 4414847."
+   },
+   {
+    "id": "DOC-2121-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Payroll for 240 New York restaurants and shops. Domestic only."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2121-01",
+    "direction": "outgoing",
+    "counterparty": "Employee payroll disbursements",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 3400,
+    "total_usd_12m": 41200000,
+    "reference": "Payroll runs"
+   },
+   {
+    "id": "WIR-2121-02",
+    "direction": "incoming",
+    "counterparty": "Client payroll funding",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 1440,
+    "total_usd_12m": 42100000,
+    "reference": "Client funding"
+   }
+  ],
+  "registry": {
+   "id": "REG-NY-4414847",
+   "name": "Harbor Point Payroll Services LLC",
+   "state": "New York",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Gloria Santos",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2122",
+  "profile_id": "PRF-2122",
+  "legal_name": "Bayview Marine Services LLC",
+  "state": "Florida",
+  "business": "Repairs and maintains recreational boats at two marinas in Tampa Bay",
+  "naics": "811490",
+  "onboarded": "2023-04-15",
+  "last_review": "2024-04-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": null,
+  "owners": [
+   {
+    "name": "Curtis Lane",
+    "percent": 80,
+    "residence": "United States"
+   },
+   {
+    "name": "Jo Martin",
+    "percent": 20,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2122-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-02-25",
+    "text": "Certification of beneficial owners for Bayview Marine Services LLC. Owners of 25% or more: Curtis Lane, 80%, resides in United States; Jo Martin, 20%, resides in United States. Control person: Curtis Lane. Certified true and complete on 2025-02-25."
+   },
+   {
+    "id": "DOC-2122-2",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Bayview Marine Services LLC formed in Florida, file number 4414854."
+   },
+   {
+    "id": "DOC-2122-3",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Bayview Marine, full-service boat repair in St. Petersburg and Clearwater."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2122-01",
+    "direction": "outgoing",
+    "counterparty": "Parts suppliers",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 40,
+    "total_usd_12m": 390000,
+    "reference": "Parts"
+   },
+   {
+    "id": "WIR-2122-02",
+    "direction": "incoming",
+    "counterparty": "Boat owners",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 300,
+    "total_usd_12m": 720000,
+    "reference": "Service invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-FL-4414854",
+   "name": "Bayview Marine Services LLC",
+   "state": "Florida",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Corporate Agents of Florida",
+   "officers": [
+    {
+     "name": "Curtis Lane",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Jo Martin",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2123",
+  "profile_id": "PRF-2123",
+  "legal_name": "Emirates Trade Clearing LLC",
+  "state": "New York",
+  "business": "Trade payment services",
+  "naics": "522320",
+  "onboarded": "2023-05-15",
+  "last_review": "2024-05-20",
+  "risk_rating": "medium",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 20,
+   "monthly_outgoing_usd": 800000,
+   "monthly_incoming_wires": 20,
+   "monthly_incoming_usd": 820000,
+   "countries": [
+    "United States",
+    "United Arab Emirates"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Faisal Qureshi",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2123-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-07-28",
+    "text": "Certification of beneficial owners for Emirates Trade Clearing LLC. Owners of 25% or more: Faisal Qureshi, 100%, resides in United States. Control person: Faisal Qureshi. Certified true and complete on 2025-07-28."
+   },
+   {
+    "id": "DOC-2123-2",
+    "type": "Expected activity statement",
+    "date": "2025-07-28",
+    "text": "Expected monthly activity: about 20 outgoing wires totaling $800,000; about 20 incoming wires totaling $820,000. Countries: United States, United Arab Emirates. Purpose of account: operating account for trade payment services."
+   },
+   {
+    "id": "DOC-2123-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Emirates Trade Clearing LLC formed in New York, file number 4414861."
+   },
+   {
+    "id": "DOC-2123-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Emirates Trade Clearing, US payment agent for Gulf businesses."
+   },
+   {
+    "id": "DOC-2123-5",
+    "type": "Agency agreement",
+    "date": "2025-07-01",
+    "text": "Emirates Trade Clearing LLC acts as US payment agent for Al Noor Exchange LLC, an exchange house licensed in Dubai, receiving its settlement wires and paying its remitters' US beneficiaries."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2123-01",
+    "direction": "incoming",
+    "counterparty": "Emirates NBD Bank (P.J.S.C) on behalf of Al Noor Exchange LLC",
+    "bank": "Emirates NBD Bank (P.J.S.C)",
+    "bic": "EBILAEADXXX",
+    "bank_country": "United Arab Emirates",
+    "count_12m": 150,
+    "total_usd_12m": 9100000,
+    "reference": "Exchange house settlement"
+   },
+   {
+    "id": "WIR-2123-02",
+    "direction": "outgoing",
+    "counterparty": "US payees of Al Noor Exchange remitters",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 950,
+    "total_usd_12m": 8900000,
+    "reference": "Payouts"
+   }
+  ],
+  "registry": {
+   "id": "REG-NY-4414861",
+   "name": "Emirates Trade Clearing LLC",
+   "state": "New York",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Faisal Qureshi",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2124",
+  "profile_id": "PRF-2124",
+  "legal_name": "Sweet Harvest Bakery LLC",
+  "state": "California",
+  "business": "Bakery cafe in Fresno selling pastries and coffee",
+  "naics": "311811",
+  "onboarded": "2023-06-15",
+  "last_review": "2024-06-20",
+  "risk_rating": "medium",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 4,
+   "monthly_outgoing_usd": 30000,
+   "monthly_incoming_wires": 10,
+   "monthly_incoming_usd": 45000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Kevin Tran",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2124-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-08-19",
+    "text": "Certification of beneficial owners for Sweet Harvest Bakery LLC. Owners of 25% or more: Kevin Tran, 100%, resides in United States. Control person: Kevin Tran. Certified true and complete on 2025-08-19."
+   },
+   {
+    "id": "DOC-2124-2",
+    "type": "Expected activity statement",
+    "date": "2025-08-19",
+    "text": "Expected monthly activity: about 4 outgoing wires totaling $30,000; about 10 incoming wires totaling $45,000. Countries: United States. Purpose of account: operating account for bakery cafe in fresno selling pastries and coffee."
+   },
+   {
+    "id": "DOC-2124-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Sweet Harvest Bakery LLC formed in California, file number 4414868."
+   },
+   {
+    "id": "DOC-2124-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Sweet Harvest Bakery, croissants and coffee on Olive Avenue."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2124-01",
+    "direction": "outgoing",
+    "counterparty": "Gulf Gadget Trading FZE",
+    "bank": "Emirates NBD Bank (P.J.S.C)",
+    "bic": "EBILAEADXXX",
+    "bank_country": "United Arab Emirates",
+    "count_12m": 26,
+    "total_usd_12m": 3940000,
+    "reference": "Mobile phones"
+   },
+   {
+    "id": "WIR-2124-02",
+    "direction": "outgoing",
+    "counterparty": "Bright Circuit Electronics FZE",
+    "bank": "Emirates NBD Bank (P.J.S.C)",
+    "bic": "EBILAEADXXX",
+    "bank_country": "United Arab Emirates",
+    "count_12m": 19,
+    "total_usd_12m": 2860000,
+    "reference": "Laptops"
+   },
+   {
+    "id": "WIR-2124-03",
+    "direction": "incoming",
+    "counterparty": "Unrelated individuals and companies",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 160,
+    "total_usd_12m": 6820000,
+    "reference": "Various"
+   }
+  ],
+  "registry": {
+   "id": "REG-CA-4414868",
+   "name": "Sweet Harvest Bakery LLC",
+   "state": "California",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Corporate Agents of California",
+   "officers": [
+    {
+     "name": "Kevin Tran",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2125",
+  "profile_id": "PRF-2125",
+  "legal_name": "Verde Valley Produce Co",
+  "state": "California",
+  "business": "Imports fresh asparagus and blueberries from Peru and sells to grocery distributors in California",
+  "naics": "424480",
+  "onboarded": "2023-07-15",
+  "last_review": "2024-07-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 8,
+   "monthly_outgoing_usd": 300000,
+   "monthly_incoming_wires": 20,
+   "monthly_incoming_usd": 380000,
+   "countries": [
+    "United States",
+    "Peru"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Ana Lucia Paredes",
+    "percent": 51,
+    "residence": "United States"
+   },
+   {
+    "name": "Tom Becker",
+    "percent": 49,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2125-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-08-01",
+    "text": "Certification of beneficial owners for Verde Valley Produce Co. Owners of 25% or more: Ana Lucia Paredes, 51%, resides in United States; Tom Becker, 49%, resides in United States. Control person: Ana Lucia Paredes. Certified true and complete on 2025-08-01."
+   },
+   {
+    "id": "DOC-2125-2",
+    "type": "Expected activity statement",
+    "date": "2025-08-01",
+    "text": "Expected monthly activity: about 8 outgoing wires totaling $300,000; about 20 incoming wires totaling $380,000. Countries: United States, Peru. Purpose of account: operating account for imports fresh asparagus and blueberries from peru and sells to grocery distributors in california."
+   },
+   {
+    "id": "DOC-2125-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Verde Valley Produce Co formed in California, file number 4414875."
+   },
+   {
+    "id": "DOC-2125-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Verde Valley brings Peruvian asparagus and blueberries to West Coast grocers year round."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2125-01",
+    "direction": "outgoing",
+    "counterparty": "Agricola Costa Norte S.A.C.",
+    "bank": "BANCO DE CREDITO DEL PERU",
+    "bic": "BCPLPEPLXXX",
+    "bank_country": "Peru",
+    "count_12m": 70,
+    "total_usd_12m": 5020000,
+    "reference": "Produce lots, season 2026"
+   },
+   {
+    "id": "WIR-2125-02",
+    "direction": "incoming",
+    "counterparty": "Distributor payments",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 260,
+    "total_usd_12m": 5390000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-CA-4414875",
+   "name": "Verde Valley Produce Co",
+   "state": "California",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Corporate Agents of California",
+   "officers": [
+    {
+     "name": "Ana Lucia Paredes",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Tom Becker",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2126",
+  "profile_id": "PRF-2126",
+  "legal_name": "Granite Peak Construction Supply Inc",
+  "state": "Pennsylvania",
+  "business": "Sells lumber, drywall and fasteners to contractors in central Pennsylvania",
+  "naics": "423310",
+  "onboarded": "2023-08-15",
+  "last_review": "2024-08-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 10,
+   "monthly_outgoing_usd": 150000,
+   "monthly_incoming_wires": 30,
+   "monthly_incoming_usd": 190000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Bill Novak",
+    "percent": 60,
+    "residence": "United States"
+   },
+   {
+    "name": "Carla Novak",
+    "percent": 40,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2126-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-09-09",
+    "text": "Certification of beneficial owners for Granite Peak Construction Supply Inc. Owners of 25% or more: Bill Novak, 60%, resides in United States; Carla Novak, 40%, resides in United States. Control person: Bill Novak. Certified true and complete on 2025-09-09."
+   },
+   {
+    "id": "DOC-2126-2",
+    "type": "Expected activity statement",
+    "date": "2025-09-09",
+    "text": "Expected monthly activity: about 10 outgoing wires totaling $150,000; about 30 incoming wires totaling $190,000. Countries: United States. Purpose of account: operating account for sells lumber, drywall and fasteners to contractors in central pennsylvania."
+   },
+   {
+    "id": "DOC-2126-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Granite Peak Construction Supply Inc formed in Pennsylvania, file number 4414882."
+   },
+   {
+    "id": "DOC-2126-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Granite Peak, contractor supply yard in Harrisburg."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2126-01",
+    "direction": "outgoing",
+    "counterparty": "Keystone Lumber Mills",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 110,
+    "total_usd_12m": 4680000,
+    "reference": "Lumber"
+   },
+   {
+    "id": "WIR-2126-02",
+    "direction": "incoming",
+    "counterparty": "Contractor accounts",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 520,
+    "total_usd_12m": 5020000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-PA-4414882",
+   "name": "Granite Peak Construction Supply Inc",
+   "state": "Pennsylvania",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Bill Novak",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Carla Novak",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2127",
+  "profile_id": "PRF-2127",
+  "legal_name": "Atlas Event Rentals LLC",
+  "state": "New Jersey",
+  "business": "Rents tents, staging and furniture for weddings and corporate events",
+  "naics": "532289",
+  "onboarded": "2023-09-15",
+  "last_review": "2024-09-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 6,
+   "monthly_outgoing_usd": 60000,
+   "monthly_incoming_wires": 20,
+   "monthly_incoming_usd": 90000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Victor Mendes",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2127-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-05-19",
+    "text": "Certification of beneficial owners for Atlas Event Rentals LLC. Owners of 25% or more: Victor Mendes, 100%, resides in United States. Control person: Victor Mendes. Certified true and complete on 2025-05-19."
+   },
+   {
+    "id": "DOC-2127-2",
+    "type": "Expected activity statement",
+    "date": "2025-05-19",
+    "text": "Expected monthly activity: about 6 outgoing wires totaling $60,000; about 20 incoming wires totaling $90,000. Countries: United States. Purpose of account: operating account for rents tents, staging and furniture for weddings and corporate events."
+   },
+   {
+    "id": "DOC-2127-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Atlas Event Rentals LLC formed in New Jersey, file number 4414889."
+   },
+   {
+    "id": "DOC-2127-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Atlas Event Rentals, New Jersey's event rental company since 2011."
+   },
+   {
+    "id": "DOC-2127-5",
+    "type": "Activity update letter",
+    "date": "2026-04-08",
+    "text": "Atlas signed a three-year staging contract with a stadium operator in East Rutherford starting April 2026. We expect outgoing wires of roughly $130,000 a month for staging equipment through 2026, about double our earlier estimate. Copies of the contract and purchase orders are attached. Signed Victor Mendes, Owner."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2127-01",
+    "direction": "outgoing",
+    "counterparty": "Garden State Staging Inc",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 40,
+    "total_usd_12m": 1580000,
+    "reference": "Staging purchases for MetLife contract"
+   },
+   {
+    "id": "WIR-2127-02",
+    "direction": "incoming",
+    "counterparty": "Event clients",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 300,
+    "total_usd_12m": 1910000,
+    "reference": "Rentals"
+   }
+  ],
+  "registry": {
+   "id": "REG-NJ-4414889",
+   "name": "Atlas Event Rentals LLC",
+   "state": "New Jersey",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Victor Mendes",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2128",
+  "profile_id": "PRF-2128",
+  "legal_name": "Copperline Imports LLC",
+  "state": "Texas",
+  "business": "Imports copper wire and fittings from Mexico for electrical contractors",
+  "naics": "423610",
+  "onboarded": "2023-01-15",
+  "last_review": "2024-01-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 6,
+   "monthly_outgoing_usd": 180000,
+   "monthly_incoming_wires": 20,
+   "monthly_incoming_usd": 220000,
+   "countries": [
+    "United States",
+    "Mexico"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Sara Whitfield",
+    "percent": 60,
+    "residence": "United States"
+   },
+   {
+    "name": "Jorge Lugo",
+    "percent": 40,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2128-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-06-17",
+    "text": "Certification of beneficial owners for Copperline Imports LLC. Owners of 25% or more: Sara Whitfield, 60%, resides in United States; Jorge Lugo, 40%, resides in United States. Control person: Sara Whitfield. Certified true and complete on 2025-06-17."
+   },
+   {
+    "id": "DOC-2128-2",
+    "type": "Expected activity statement",
+    "date": "2025-06-17",
+    "text": "Expected monthly activity: about 6 outgoing wires totaling $180,000; about 20 incoming wires totaling $220,000. Countries: United States, Mexico. Purpose of account: operating account for imports copper wire and fittings from mexico for electrical contractors."
+   },
+   {
+    "id": "DOC-2128-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Copperline Imports LLC formed in Texas, file number 4414896."
+   },
+   {
+    "id": "DOC-2128-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Copperline supplies wire and fittings to 400 electrical contractors in Texas."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2128-01",
+    "direction": "outgoing",
+    "counterparty": "Cobre y Conductores de Jalisco S.A. de C.V.",
+    "bank": "Banco Santander Mexico S.A.",
+    "bic": "BMSXMXMMXXX",
+    "bank_country": "Mexico",
+    "count_12m": 40,
+    "total_usd_12m": 2010000,
+    "reference": "Copper wire"
+   },
+   {
+    "id": "WIR-2128-02",
+    "direction": "incoming",
+    "counterparty": "Electrical contractors",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 280,
+    "total_usd_12m": 2560000,
+    "reference": "Invoices"
+   }
+  ],
+  "registry": {
+   "id": "REG-TX-4414896",
+   "name": "Copperline Imports LLC",
+   "state": "Texas",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Corporate Agents of Texas",
+   "officers": [
+    {
+     "name": "Sara Whitfield",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Jorge Lugo",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Raymundo Perez Uribe",
+     "title": "Manager",
+     "residence": "Mexico"
+    }
+   ],
+   "filings": [
+    "Amendment filed 2026-08-02: Raymundo Perez Uribe, of Guadalajara, Mexico, added as manager"
+   ]
+  }
+ },
+ {
+  "id": "CUS-2129",
+  "profile_id": "PRF-2129",
+  "legal_name": "Carrasco Family Bakery LLC",
+  "state": "Texas",
+  "business": "Bakery with two retail stores in San Antonio",
+  "naics": "311811",
+  "onboarded": "2023-02-15",
+  "last_review": "2024-02-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "Josefa Carrasco Leyva, born 3 May 1971 in San Antonio, Texas, US citizen; Texas driver license on file",
+  "expected_activity": {
+   "monthly_outgoing_wires": 4,
+   "monthly_outgoing_usd": 40000,
+   "monthly_incoming_wires": 10,
+   "monthly_incoming_usd": 55000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Josefa Carrasco Leyva",
+    "percent": 100,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2129-1",
+    "type": "Beneficial ownership certification",
+    "date": "2025-10-03",
+    "text": "Certification of beneficial owners for Carrasco Family Bakery LLC. Owners of 25% or more: Josefa Carrasco Leyva, 100%, resides in United States. Control person: Josefa Carrasco Leyva. Certified true and complete on 2025-10-03."
+   },
+   {
+    "id": "DOC-2129-2",
+    "type": "Expected activity statement",
+    "date": "2025-10-03",
+    "text": "Expected monthly activity: about 4 outgoing wires totaling $40,000; about 10 incoming wires totaling $55,000. Countries: United States. Purpose of account: operating account for bakery with two retail stores in san antonio."
+   },
+   {
+    "id": "DOC-2129-3",
+    "type": "Certificate of formation",
+    "date": "2017-09-12",
+    "text": "Carrasco Family Bakery LLC formed in Texas, file number 4414903."
+   },
+   {
+    "id": "DOC-2129-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Family bakery in San Antonio since 1998. Conchas, tres leches and wedding cakes."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2129-01",
+    "direction": "outgoing",
+    "counterparty": "Lone Star Flour Mills",
+    "bank": "Wells Fargo Bank, N.A.",
+    "bic": "WFBIUS6S",
+    "bank_country": "United States",
+    "count_12m": 44,
+    "total_usd_12m": 430000,
+    "reference": "Flour and sugar"
+   },
+   {
+    "id": "WIR-2129-02",
+    "direction": "incoming",
+    "counterparty": "Card settlement deposits",
+    "bank": "JPMorgan Chase Bank, N.A.",
+    "bic": "CHASUS33",
+    "bank_country": "United States",
+    "count_12m": 120,
+    "total_usd_12m": 610000,
+    "reference": "Card sales"
+   }
+  ],
+  "registry": {
+   "id": "REG-TX-4414903",
+   "name": "Carrasco Family Bakery LLC",
+   "state": "Texas",
+   "status": "Active",
+   "formed": "2017-09-12",
+   "registered_agent": "Corporate Agents of Texas",
+   "officers": [
+    {
+     "name": "Josefa Carrasco Leyva",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ },
+ {
+  "id": "CUS-2130",
+  "profile_id": "PRF-2130",
+  "legal_name": "Summit Medical Billing LLC",
+  "state": "Pennsylvania",
+  "business": "Medical billing and claims follow-up for physician practices in Pennsylvania",
+  "naics": "561110",
+  "onboarded": "2023-03-15",
+  "last_review": "2024-03-20",
+  "risk_rating": "low",
+  "account_purpose": "Operating account",
+  "owner_note": "",
+  "expected_activity": {
+   "monthly_outgoing_wires": 12,
+   "monthly_outgoing_usd": 120000,
+   "monthly_incoming_wires": 30,
+   "monthly_incoming_usd": 160000,
+   "countries": [
+    "United States"
+   ]
+  },
+  "owners": [
+   {
+    "name": "Erin Walsh",
+    "percent": 65,
+    "residence": "United States"
+   },
+   {
+    "name": "Sam Patel",
+    "percent": 35,
+    "residence": "United States"
+   }
+  ],
+  "documents": [
+   {
+    "id": "DOC-2130-1",
+    "type": "Beneficial ownership certification",
+    "date": "2026-02-11",
+    "text": "Certification of beneficial owners for Summit Medical Billing LLC. Owners of 25% or more: Erin Walsh, 65%, resides in United States; Sam Patel, 35%, resides in United States. Control person: Erin Walsh. Certified true and complete on 2026-02-11."
+   },
+   {
+    "id": "DOC-2130-2",
+    "type": "Expected activity statement",
+    "date": "2026-02-11",
+    "text": "Expected monthly activity: about 12 outgoing wires totaling $120,000; about 30 incoming wires totaling $160,000. Countries: United States. Purpose of account: operating account for medical billing and claims follow-up for physician practices in pennsylvania."
+   },
+   {
+    "id": "DOC-2130-3",
+    "type": "Certificate of formation",
+    "date": "2019-03-01",
+    "text": "Summit Medical Billing LLC formed in Pennsylvania, file number 4414910."
+   },
+   {
+    "id": "DOC-2130-4",
+    "type": "Website snapshot",
+    "date": "2026-11-28",
+    "text": "Summit handles billing for 85 physician practices across Pennsylvania."
+   }
+  ],
+  "wires": [
+   {
+    "id": "WIR-2130-01",
+    "direction": "outgoing",
+    "counterparty": "Payroll and office lease",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 140,
+    "total_usd_12m": 1420000,
+    "reference": "Operating"
+   },
+   {
+    "id": "WIR-2130-02",
+    "direction": "incoming",
+    "counterparty": "Practice service fees",
+    "bank": "Bank of America, N.A.",
+    "bic": "BOFAUS3N",
+    "bank_country": "United States",
+    "count_12m": 360,
+    "total_usd_12m": 1880000,
+    "reference": "Monthly fees"
+   }
+  ],
+  "registry": {
+   "id": "REG-PA-4414910",
+   "name": "Summit Medical Billing LLC",
+   "state": "Pennsylvania",
+   "status": "Active",
+   "formed": "2019-03-01",
+   "registered_agent": "Northeast Registered Agents Inc",
+   "officers": [
+    {
+     "name": "Erin Walsh",
+     "title": "Member",
+     "residence": "United States"
+    },
+    {
+     "name": "Sam Patel",
+     "title": "Member",
+     "residence": "United States"
+    }
+   ],
+   "filings": []
+  }
+ }
+]
